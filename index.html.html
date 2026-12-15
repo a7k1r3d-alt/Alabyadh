@@ -1,0 +1,2394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نماذج ترويسة الكتب الشرعية والعلمية — 253 نموذجاً متكاملاً</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --bg-parchment: #f7f4ee;
+      --surface-card: #ffffff;
+      --border-warm: #e4dccd;
+      --ink-main: #1d1a16;
+      --ink-muted: #645c50;
+      --gold-accent: #8c6626;
+      --gold-soft: #f3ece0;
+    }
+
+    body {
+      font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-parchment);
+      color: var(--ink-main);
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .font-book {
+      font-family: 'Amiri', 'Traditional Arabic', 'Times New Roman', serif;
+    }
+
+    .header-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .book-paper-preview {
+      background: linear-gradient(180deg, #fffdf9 0%, #fcfaf4 100%);
+      border: 1px solid #e6dfd1;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.8);
+    }
+
+    .sample-lines {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 16px,
+        rgba(140, 128, 110, 0.14) 16px,
+        rgba(140, 128, 110, 0.14) 18px
+      );
+    }
+
+    .color-swatch {
+      width: 26px;
+      height: 26px;
+      border-radius: 9999px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .color-swatch.active {
+      border-color: #ffffff;
+      box-shadow: 0 0 0 2px var(--gold-accent);
+      transform: scale(1.1);
+    }
+
+    .filter-pill {
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill.active {
+      background-color: #1d1a16;
+      color: #ffffff;
+      border-color: #1d1a16;
+    }
+
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .model-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #d4ccc0 !important;
+        margin-bottom: 14px !important;
+      }
+      .book-paper-preview {
+        border: none !important;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+
+  <!-- Top Header -->
+  <header class="bg-white border-b border-[#e4dccd] sticky top-0 z-30 no-print">
+    <!-- Dedication Banner -->
+    <div class="bg-[#1d1a16] text-[#f3e3c3] border-b border-[#8c6626]/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 text-center">
+        <p class="font-book text-sm sm:text-base font-bold tracking-wide flex items-center justify-center gap-2.5">
+          <span class="text-[#c9a255] text-xs" aria-hidden="true">❖</span>
+          <span>هدية لكل باحث وكاتب / عبد الرحمن الأبيض</span>
+          <span class="text-[#c9a255] text-xs" aria-hidden="true">❖</span>
+        </p>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-[#f3ece0] border border-[#e0d3bc] flex items-center justify-center text-[#8c6626] shrink-0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            <path d="M8 7h8" />
+            <path d="M8 11h5" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-bold text-[#1d1a16] leading-tight">نماذج ترويسة الكتب الشرعية والعلمية</h1>
+          <p class="text-xs sm:text-sm text-[#645c50]">253 نموذجاً: 53 إطاراً منفصلاً + 50 متّصلاً بالطرف + 50 برقم بالوسط + 50 بخطّين بالوسط + 50 بخطّين بالجوانب</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="btnToggleMockup" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-lg border border-[#d8cebd] bg-[#faf7f2] hover:bg-[#f0e9dc] text-[#1d1a16] transition">
+          معاينة داخل صفحة كتاب
+        </button>
+        <button id="btnPrint" type="button" class="px-3.5 py-2 text-xs sm:text-sm font-medium rounded-lg bg-[#1d1a16] hover:bg-[#332e27] text-white transition flex items-center gap-1.5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>طباعة / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Print-only Title -->
+  <div class="hidden print:block text-center py-4 border-b border-gray-300 mb-6">
+    <p class="font-book text-base font-bold text-[#7c5619] mb-1">هدية لكل باحث وكاتب / عبد الرحمن الأبيض</p>
+    <h1 class="text-2xl font-bold font-book">نماذج ترويسة الكتب الشرعية والعلمية (253 نموذجاً)</h1>
+    <p class="text-sm text-gray-600 mt-1">الصفحة الزوجية: رقم الصفحة أقصى اليمين | الصفحة الفردية: رقم الصفحة أقصى اليسار</p>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- Customization Toolbar -->
+    <section class="bg-white rounded-2xl border border-[#e4dccd] p-4 sm:p-5 shadow-sm no-print">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+        <!-- Even Page Title -->
+        <div class="md:col-span-4">
+          <label for="inputEvenTitle" class="block text-xs font-bold text-[#645c50] mb-1.5">نص الترويسة — الصفحة الزوجية (اسم الكتاب)</label>
+          <input id="inputEvenTitle" type="text" value="إعلام الموقعين عن رب العالمين" class="w-full px-3 py-2 text-sm rounded-lg border border-[#d9d0c1] bg-[#fcfbf8] focus:outline-none focus:border-[#8c6626] font-book text-base" />
+        </div>
+
+        <!-- Odd Page Title -->
+        <div class="md:col-span-4">
+          <label for="inputOddTitle" class="block text-xs font-bold text-[#645c50] mb-1.5">نص الترويسة — الصفحة الفردية (الباب أو الفصل)</label>
+          <input id="inputOddTitle" type="text" value="فصل في أصول الفتوى ومراتب الاستدلال" class="w-full px-3 py-2 text-sm rounded-lg border border-[#d9d0c1] bg-[#fcfbf8] focus:outline-none focus:border-[#8c6626] font-book text-base" />
+        </div>
+
+        <!-- Page Numbers -->
+        <div class="md:col-span-2">
+          <label for="inputEvenNum" class="block text-xs font-bold text-[#645c50] mb-1.5">رقم الزوجية / الفردية</label>
+          <div class="flex items-center gap-1.5">
+            <input id="inputEvenNum" type="number" min="2" step="2" value="24" class="w-1/2 px-2.5 py-2 text-sm text-center rounded-lg border border-[#d9d0c1] bg-[#fcfbf8] focus:outline-none focus:border-[#8c6626]" title="رقم الصفحة الزوجية" />
+            <input id="inputOddNum" type="number" min="1" step="2" value="25" class="w-1/2 px-2.5 py-2 text-sm text-center rounded-lg border border-[#d9d0c1] bg-[#fcfbf8] focus:outline-none focus:border-[#8c6626]" title="رقم الصفحة الفردية" />
+          </div>
+        </div>
+
+        <!-- Numerals Toggle & Blank Mode -->
+        <div class="md:col-span-2 flex flex-col justify-end gap-1.5">
+          <label class="inline-flex items-center gap-2 text-xs font-medium text-[#1d1a16] cursor-pointer select-none">
+            <input id="chkArabicDigits" type="checkbox" checked class="rounded border-[#c5baa8] accent-[#8c6626] w-4 h-4" />
+            <span>أرقام هندية (٢٤ / ٢٥)</span>
+          </label>
+          <label class="inline-flex items-center gap-2 text-xs font-medium text-[#1d1a16] cursor-pointer select-none">
+            <input id="chkBlankFrames" type="checkbox" class="rounded border-[#c5baa8] accent-[#8c6626] w-4 h-4" />
+            <span>إطارات فارغة (بدون نص)</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Second Row: Stroke Weight & Category Filter -->
+      <div class="mt-4 pt-4 border-t border-[#efe9de] flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- Stroke Weight -->
+          <div class="flex items-center gap-1.5">
+            <span class="text-xs font-bold text-[#645c50]">سُمك الزخرفة:</span>
+            <select id="selectWeight" class="text-xs px-2.5 py-1.5 rounded-lg border border-[#d9d0c1] bg-[#fcfbf8] focus:outline-none focus:border-[#8c6626]">
+              <option value="0.82">رفيع دقيق</option>
+              <option value="1" selected>متوسط متوازن</option>
+              <option value="1.25">بارز واضح</option>
+            </select>
+          </div>
+          <span class="text-[11px] text-[#7c5619] bg-[#faf4e8] border border-[#e8dcc4] rounded-lg px-2.5 py-1">لتلوين أي نموذج بشكل مستقل، اضغط زر <strong>تلوين</strong> أعلى بطاقة النموذج</span>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="filterBar" class="flex flex-wrap items-center gap-1.5">
+          <button type="button" data-filter="all" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">الكل (253)</button>
+          <button type="button" data-filter="dualline_side" class="filter-pill active px-3 py-1.5 text-xs font-bold rounded-full border border-[#8c6626] bg-[#faf4e8] text-[#7c5619]">خطّان ملوّنان بالجوانب (50)</button>
+          <button type="button" data-filter="centered_frame" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">إطار برقم بالوسط (50)</button>
+          <button type="button" data-filter="connected" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">إطار متّصل بالطرف (50)</button>
+          <button type="button" data-filter="dualline" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">خطّان ملوّنان بالوسط (50)</button>
+          <button type="button" data-filter="heritage" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">تراثي مزخرف (10)</button>
+          <button type="button" data-filter="geometric" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">هندسي إسلامي (13)</button>
+          <button type="button" data-filter="floral" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">نباتي وزهري (10)</button>
+          <button type="button" data-filter="architectural" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">معماري ومحرابي (10)</button>
+          <button type="button" data-filter="academic" class="filter-pill px-3 py-1.5 text-xs font-medium rounded-full border border-[#d8cebd] bg-white text-[#1d1a16]">علمي رصين (10)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Orientation Legend & Counter -->
+    <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-[#645c50] no-print">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#8c6626]"></span>
+          <span><strong>الصفحة الزوجية:</strong> إطار رقم الصفحة في <u>أقصى اليمين</u></span>
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#1d1a16]"></span>
+          <span><strong>الصفحة الفردية:</strong> إطار رقم الصفحة في <u>أقصى اليسار</u></span>
+        </span>
+      </div>
+      <span id="visibleCountLabel" class="text-[#8c6626] font-bold">يعرض 50 نموذجاً — التحميل دائماً مفرّغ بدون نص (SVG / PNG / ZIP)</span>
+    </div>
+
+    <!-- Models Container -->
+    <div id="modelsGrid" class="space-y-6"></div>
+
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 bg-[#1d1a16] text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg no-print">
+    تم النسخ بنجاح
+  </div>
+
+  <script>
+    // Application State
+    const state = {
+      evenTitle: 'إعلام الموقعين عن رب العالمين',
+      oddTitle: 'فصل في أصول الفتوى ومراتب الاستدلال',
+      evenNum: '24',
+      oddNum: '25',
+      arabicDigits: true,
+      blankFrames: false,
+      modelColors: {},
+      openColorPanels: new Set(),
+      weight: 1,
+      filter: 'dualline_side',
+      showMockup: false
+    };
+
+    const ARABIC_DIGITS = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+
+    function formatDigits(val) {
+      const str = String(val || '').trim();
+      if (!state.arabicDigits) return str;
+      return str.replace(/\d/g, d => ARABIC_DIGITS[Number(d)]);
+    }
+
+    function escapeXml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function sw(v) {
+      return (v * state.weight).toFixed(2);
+    }
+
+    function starPath(cx, cy, points, R, r) {
+      let pts = [];
+      const total = points * 2;
+      for (let i = 0; i < total; i++) {
+        const angle = (Math.PI * i) / points - Math.PI / 2;
+        const rad = i % 2 === 0 ? R : r;
+        const x = cx + rad * Math.cos(angle);
+        const y = cy + rad * Math.sin(angle);
+        pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+      }
+      return `M ${pts.join(' L ')} Z`;
+    }
+
+    function star8Path(cx, cy, R, r) {
+      return starPath(cx, cy, 8, R, r);
+    }
+
+    function diamond(cx, cy, rx, ry) {
+      return `M ${cx} ${cy - ry} L ${cx + rx} ${cy} L ${cx} ${cy + ry} L ${cx - rx} ${cy} Z`;
+    }
+
+    // ------------------------------------------------------------
+    // Reusable Ornamental Building Blocks for Models 11–50
+    // Canonical Orientation = EVEN PAGE (Number box on FAR RIGHT at cx=852, Main frame x=20..776)
+    // ------------------------------------------------------------
+
+    const MAIN_FRAMES = {
+      stepped(c) {
+        return `
+          <path d="M 42 22 H 758 V 30 H 768 V 40 H 776 V 76 H 768 V 86 H 758 V 94 H 42 V 86 H 32 V 76 H 24 V 40 H 32 V 30 H 42 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 48 28 H 752 V 35 H 761 V 44 H 769 V 72 H 761 V 81 H 752 V 88 H 48 V 81 H 39 V 72 H 31 V 44 H 39 V 35 H 48 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      pointed(c) {
+        return `
+          <path d="M 60 24 H 736 L 776 58 L 736 92 H 60 L 20 58 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 64 30 H 732 L 766 58 L 732 86 H 64 L 30 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      ogee(c) {
+        return `
+          <path d="M 64 25 H 732 C 750 25, 756 44, 776 58 C 756 72, 750 91, 732 91 H 64 C 46 91, 40 72, 20 58 C 40 44, 46 25, 64 25 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 68 31 H 728 C 743 31, 749 47, 766 58 C 749 69, 743 85, 728 85 H 68 C 53 85, 47 69, 30 58 C 47 47, 53 31, 68 31 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      chamfer(c) {
+        return `
+          <polygon points="38,22 758,22 776,40 776,76 758,94 38,94 20,76 20,40" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <polygon points="43,28 753,28 769,44 769,72 753,88 43,88 27,72 27,44" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      doubleRect(c) {
+        return `
+          <rect x="24" y="24" width="750" height="68" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="30" y="30" width="738" height="56" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      rounded(c) {
+        return `
+          <rect x="24" y="25" width="748" height="66" rx="14" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="30" y="31" width="736" height="54" rx="10" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      notched(c) {
+        // Concave inward-curved corners (classic Islamic manuscript border)
+        return `
+          <path d="M 38 22 H 758 A 16 16 0 0 0 774 38 V 78 A 16 16 0 0 0 758 94 H 38 A 16 16 0 0 0 22 78 V 38 A 16 16 0 0 0 38 22 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 43 28 H 753 A 14 14 0 0 0 768 43 V 73 A 14 14 0 0 0 753 88 H 43 A 14 14 0 0 0 28 73 V 43 A 14 14 0 0 0 43 28 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      scalloped(c) {
+        return `
+          <path d="M 52 24 H 744 C 756 24, 758 38, 768 44 C 778 50, 778 66, 768 72 C 758 78, 756 92, 744 92 H 52 C 40 92, 38 78, 28 72 C 18 66, 18 50, 28 44 C 38 38, 40 24, 52 24 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 56 30 H 740 C 749 30, 752 42, 760 47 C 769 52, 769 64, 760 69 C 752 74, 749 86, 740 86 H 56 C 47 86, 44 74, 36 69 C 27 64, 27 52, 36 47 C 44 42, 47 30, 56 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      ribbon(c) {
+        // Swallowtail banner cartouche
+        return `
+          <path d="M 22 24 H 774 L 758 58 L 774 92 H 22 L 38 58 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 32 30 H 764 L 750 58 L 764 86 H 32 L 46 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      tabula(c) {
+        // Tabula Ansata (Classical Arabic epigraphic plaque)
+        return `
+          <rect x="52" y="24" width="692" height="68" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="58" y="30" width="680" height="56" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <polygon points="52,40 22,26 22,90 52,76" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <polygon points="46,45 28,36 28,80 46,71" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <polygon points="744,40 774,26 774,90 744,76" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <polygon points="750,45 768,36 768,80 750,71" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      openRule(c) {
+        // Clean open academic double-rule top and bottom with ornamental brackets at ends
+        return `
+          <line x1="26" y1="24" x2="770" y2="24" stroke="${c}" stroke-width="${sw(2)}" />
+          <line x1="34" y1="30" x2="762" y2="30" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <line x1="26" y1="92" x2="770" y2="92" stroke="${c}" stroke-width="${sw(2)}" />
+          <line x1="34" y1="86" x2="762" y2="86" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <path d="M 26 24 C 14 40, 14 76, 26 92" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <path d="M 770 24 C 782 40, 782 76, 770 92" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+        `;
+      },
+      mihrabEnds(c) {
+        // Architectural horseshoe/mihrab side arches
+        return `
+          <path d="M 54 24 H 742 C 764 24, 776 38, 776 58 C 776 78, 764 92, 742 92 H 54 C 32 92, 20 78, 20 58 C 20 38, 32 24, 54 24 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 56 30 H 740 C 758 30, 769 42, 769 58 C 769 74, 758 86, 740 86 H 56 C 38 86, 27 74, 27 58 C 27 42, 38 30, 56 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <line x1="56" y1="30" x2="56" y2="86" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <line x1="740" y1="30" x2="740" y2="86" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      }
+    };
+
+    const ACCENTS = {
+      crownDiamond(c) {
+        return `
+          <path d="${diamond(398, 23, 14, 5.5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <path d="${diamond(398, 23, 5, 2.3)}" fill="${c}" />
+          <path d="${diamond(398, 93, 14, 5.5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <path d="${diamond(398, 93, 5, 2.3)}" fill="${c}" />
+        `;
+      },
+      crestArch(c) {
+        return `
+          <path d="M 354 24 C 372 24, 386 12, 398 9 C 410 12, 424 24, 442 24" fill="none" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <circle cx="398" cy="17" r="2.5" fill="${c}" />
+          <path d="M 366 92 C 380 92, 390 101, 398 104 C 406 101, 416 92, 430 92" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />
+        `;
+      },
+      chainTopBot(c) {
+        let s = '';
+        for (let x = 76; x <= 720; x += 28) {
+          s += `<path d="${diamond(x, 18, 9, 3.2)}" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />`;
+          s += `<path d="${diamond(x, 98, 9, 3.2)}" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />`;
+        }
+        return s;
+      },
+      pearlDots(c) {
+        return `
+          <line x1="70" y1="18" x2="726" y2="18" stroke="${c}" stroke-width="${sw(1.8)}" stroke-dasharray="1.5 9" stroke-linecap="round" />
+          <line x1="70" y1="98" x2="726" y2="98" stroke="${c}" stroke-width="${sw(1.8)}" stroke-dasharray="1.5 9" stroke-linecap="round" />
+        `;
+      },
+      sideStars(c) {
+        return `
+          <path d="${star8Path(42, 58, 12, 7)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <circle cx="42" cy="58" r="2.6" fill="${c}" />
+          <path d="${star8Path(754, 58, 12, 7)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <circle cx="754" cy="58" r="2.6" fill="${c}" />
+        `;
+      },
+      cornerBrackets(c) {
+        return `
+          <path d="M 18 40 V 18 H 44" fill="none" stroke="${c}" stroke-width="${sw(2.4)}" />
+          <path d="M 778 40 V 18 H 752" fill="none" stroke="${c}" stroke-width="${sw(2.4)}" />
+          <path d="M 18 76 V 98 H 44" fill="none" stroke="${c}" stroke-width="${sw(2.4)}" />
+          <path d="M 778 76 V 98 H 752" fill="none" stroke="${c}" stroke-width="${sw(2.4)}" />
+        `;
+      },
+      baselineFull(c) {
+        return `
+          <line x1="20" y1="101" x2="900" y2="101" stroke="${c}" stroke-width="${sw(1.6)}" />
+          <line x1="20" y1="105" x2="900" y2="105" stroke="${c}" stroke-width="${sw(0.7)}" />
+          <path d="${diamond(398, 101, 9, 3.5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.1)}" />
+        `;
+      },
+      floralCurls(c) {
+        return `
+          <path d="M 358 24 Q 376 11, 398 19 Q 420 11, 438 24" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <path d="M 358 92 Q 376 105, 398 97 Q 420 105, 438 92" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <circle cx="38" cy="58" r="4.5" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />
+          <circle cx="38" cy="58" r="1.8" fill="${c}" />
+          <circle cx="758" cy="58" r="4.5" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />
+          <circle cx="758" cy="58" r="1.8" fill="${c}" />
+        `;
+      },
+      chevronEnds(c) {
+        return `
+          <path d="M 46 36 L 34 58 L 46 80 M 54 36 L 42 58 L 54 80" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />
+          <path d="M 750 36 L 762 58 L 750 80 M 742 36 L 754 58 L 742 80" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />
+        `;
+      },
+      latticeSide(c) {
+        return `
+          <rect x="34" y="34" width="22" height="48" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <line x1="34" y1="34" x2="56" y2="82" stroke="${c}" stroke-width="${sw(0.8)}" />
+          <line x1="56" y1="34" x2="34" y2="82" stroke="${c}" stroke-width="${sw(0.8)}" />
+          <rect x="740" y="34" width="22" height="48" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <line x1="740" y1="34" x2="762" y2="82" stroke="${c}" stroke-width="${sw(0.8)}" />
+          <line x1="762" y1="34" x2="740" y2="82" stroke="${c}" stroke-width="${sw(0.8)}" />
+        `;
+      },
+      tripleTick(c) {
+        return `
+          <line x1="348" y1="17" x2="448" y2="17" stroke="${c}" stroke-width="${sw(1.6)}" />
+          <line x1="368" y1="13" x2="428" y2="13" stroke="${c}" stroke-width="${sw(0.8)}" />
+          <line x1="348" y1="99" x2="448" y2="99" stroke="${c}" stroke-width="${sw(1.6)}" />
+          <line x1="368" y1="103" x2="428" y2="103" stroke="${c}" stroke-width="${sw(0.8)}" />
+        `;
+      },
+      cornerDots(c) {
+        return `
+          <circle cx="38" cy="34" r="2.6" fill="${c}" />
+          <circle cx="758" cy="34" r="2.6" fill="${c}" />
+          <circle cx="38" cy="82" r="2.6" fill="${c}" />
+          <circle cx="758" cy="82" r="2.6" fill="${c}" />
+        `;
+      }
+    };
+
+    const NUM_FRAMES = {
+      steppedOct(c) {
+        return `
+          <path d="M 822 24 H 882 V 32 H 892 V 42 H 898 V 74 H 892 V 84 H 882 V 92 H 822 V 84 H 812 V 74 H 806 V 42 H 812 V 32 H 822 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 827 30 H 877 V 37 H 885 V 46 H 891 V 70 H 885 V 79 H 877 V 86 H 827 V 79 H 819 V 70 H 813 V 46 H 819 V 37 H 827 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      quatrefoil(c) {
+        return `
+          <path d="M 852 20 C 866 20, 874 28, 878 36 C 888 38, 896 46, 896 58 C 896 70, 888 78, 878 80 C 874 88, 866 96, 852 96 C 838 96, 830 88, 826 80 C 816 78, 808 70, 808 58 C 808 46, 816 38, 826 36 C 830 28, 838 20, 852 20 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 852 27 C 863 27, 869 33, 873 40 C 881 42, 888 49, 888 58 C 888 67, 881 74, 873 76 C 869 83, 863 89, 852 89 C 841 89, 835 83, 831 76 C 823 74, 816 67, 816 58 C 816 49, 823 42, 831 40 C 835 33, 841 27, 852 27 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      star8(c) {
+        return `
+          <path d="${star8Path(852, 58, 42, 32)}" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="${star8Path(852, 58, 34, 26)}" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      star12(c) {
+        return `
+          <path d="${starPath(852, 58, 12, 42, 34)}" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <circle cx="852" cy="58" r="28" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      },
+      shamsaCircle(c) {
+        return `
+          <circle cx="852" cy="58" r="36" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <circle cx="852" cy="58" r="30" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <circle cx="852" cy="58" r="33" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" stroke-dasharray="1.5 6" stroke-linecap="round" />
+        `;
+      },
+      rubElHizb(c) {
+        return `
+          <rect x="820" y="26" width="64" height="64" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <rect x="820" y="26" width="64" height="64" transform="rotate(45 852 58)" fill="none" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <rect x="826" y="32" width="52" height="52" fill="#ffffff" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      hexagon(c) {
+        return `
+          <polygon points="824,22 880,22 898,58 880,94 824,94 806,58" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <polygon points="828,28 876,28 891,58 876,88 828,88 813,58" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      rosette8(c) {
+        let petals = '';
+        for (let i = 0; i < 8; i++) {
+          const ang = (i * 45) * Math.PI / 180;
+          const px = 852 + Math.cos(ang) * 31;
+          const py = 58 + Math.sin(ang) * 31;
+          petals += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="10" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.4)}" />`;
+        }
+        return `${petals}<circle cx="852" cy="58" r="28" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.6)}" /><circle cx="852" cy="58" r="23" fill="none" stroke="${c}" stroke-width="${sw(0.8)}" />`;
+      },
+      chamferBox(c) {
+        return `
+          <polygon points="824,22 880,22 898,40 898,76 880,94 824,94 806,76 806,40" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <polygon points="828,28 876,28 891,43 891,73 876,88 828,88 813,73 813,43" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      pill(c) {
+        return `
+          <rect x="808" y="26" width="88" height="64" rx="32" fill="none" stroke="${c}" stroke-width="${sw(1.9)}" />
+          <rect x="814" y="32" width="76" height="52" rx="26" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      notchedSquare(c) {
+        return `
+          <path d="M 822 22 H 882 A 14 14 0 0 0 896 36 V 80 A 14 14 0 0 0 882 94 H 822 A 14 14 0 0 0 808 80 V 36 A 14 14 0 0 0 822 22 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 826 28 H 878 A 12 12 0 0 0 890 40 V 76 A 12 12 0 0 0 878 88 H 826 A 12 12 0 0 0 814 76 V 40 A 12 12 0 0 0 826 28 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      mihrabDome(c) {
+        // Pointed Islamic dome / mihrab arch for page number
+        return `
+          <path d="M 852 16 C 874 26, 894 40, 894 60 V 92 H 810 V 60 C 810 40, 830 26, 852 16 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 852 23 C 870 32, 887 44, 887 61 V 86 H 817 V 61 C 817 44, 834 32, 852 23 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      doubleSquare(c) {
+        return `
+          <rect x="810" y="24" width="84" height="68" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="816" y="30" width="72" height="56" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+        `;
+      },
+      diamondMedallion(c) {
+        return `
+          <path d="M 852 18 L 898 58 L 852 98 L 806 58 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 852 26 L 889 58 L 852 90 L 815 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+        `;
+      }
+    };
+
+    const BRIDGES = {
+      dotLine(c) {
+        return `<line x1="779" y1="58" x2="804" y2="58" stroke="${c}" stroke-width="${sw(1.1)}" /><circle cx="791.5" cy="58" r="2.3" fill="${c}" />`;
+      },
+      doubleLine(c) {
+        return `<line x1="778" y1="54" x2="805" y2="54" stroke="${c}" stroke-width="${sw(1)}" /><line x1="778" y1="62" x2="805" y2="62" stroke="${c}" stroke-width="${sw(1)}" />`;
+      },
+      diamondLink(c) {
+        return `<path d="${diamond(791.5, 58, 11, 5)}" fill="none" stroke="${c}" stroke-width="${sw(1.1)}" /><circle cx="791.5" cy="58" r="1.8" fill="${c}" />`;
+      },
+      dashed(c) {
+        return `<line x1="778" y1="58" x2="805" y2="58" stroke="${c}" stroke-width="${sw(1.2)}" stroke-dasharray="3 3" />`;
+      },
+      tripleDot(c) {
+        return `<circle cx="784" cy="58" r="1.8" fill="${c}" /><circle cx="791.5" cy="58" r="2.5" fill="${c}" /><circle cx="799" cy="58" r="1.8" fill="${c}" />`;
+      },
+      none() {
+        return '';
+      }
+    };
+
+    function composeModel(id, name, category, categoryLabel, desc, mainKey, accentKey, numKey, bridgeKey) {
+      return {
+        id, name, category, categoryLabel, desc,
+        buildOrnament(c1, c2) {
+          const cf = c2 || c1;
+          return `
+            ${MAIN_FRAMES[mainKey](c1)}
+            ${ACCENTS[accentKey](c1)}
+            ${BRIDGES[bridgeKey](cf)}
+            ${NUM_FRAMES[numKey](cf)}
+          `;
+        }
+      };
+    }
+
+    // ------------------------------------------------------------
+    // ALL 50 MODELS (1–10 Original Bespoke + 11–50 Curated Unique Combinations)
+    // 10 per category: heritage, geometric, floral, architectural, academic
+    // ------------------------------------------------------------
+    const MODELS = [
+      // === ORIGINAL 1–10 ===
+      {
+        id: 1,
+        name: 'الطراز المملوكي المتدرّج',
+        category: 'heritage',
+        categoryLabel: 'تراثي مزخرف',
+        desc: 'خرطوشة مزدوجة بزوايا مملوكية متدرّجة ووريدات جانبية، مع إطار مثمّن متدرّج لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <path d="M 42 22 H 758 V 30 H 768 V 40 H 776 V 76 H 768 V 86 H 758 V 94 H 42 V 86 H 32 V 76 H 24 V 40 H 32 V 30 H 42 Z" fill="none" stroke="${c}" stroke-width="${sw(2.2)}" />
+            <path d="M 48 28 H 752 V 35 H 761 V 44 H 769 V 72 H 761 V 81 H 752 V 88 H 48 V 81 H 39 V 72 H 31 V 44 H 39 V 35 H 48 Z" fill="none" stroke="${c}" stroke-width="${sw(0.95)}" />
+            <rect x="44" y="32" width="5" height="5" fill="${c}" />
+            <rect x="751" y="32" width="5" height="5" fill="${c}" />
+            <rect x="44" y="79" width="5" height="5" fill="${c}" />
+            <rect x="751" y="79" width="5" height="5" fill="${c}" />
+            <path d="${diamond(398, 22, 12, 5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <path d="${diamond(398, 22, 4, 2.2)}" fill="${c}" />
+            <path d="${diamond(398, 94, 12, 5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <path d="${diamond(398, 94, 4, 2.2)}" fill="${c}" />
+            <path d="${diamond(24, 58, 7, 5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.2)}" />
+            <path d="${diamond(776, 58, 7, 5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.2)}" />
+            <line x1="783" y1="58" x2="801" y2="58" stroke="${c2}" stroke-width="${sw(1.2)}" />
+            <circle cx="792" cy="58" r="2.2" fill="${c2}" />
+            <path d="M 822 24 H 882 V 32 H 892 V 42 H 898 V 74 H 892 V 84 H 882 V 92 H 822 V 84 H 812 V 74 H 806 V 42 H 812 V 32 H 822 Z" fill="none" stroke="${c2}" stroke-width="${sw(2.2)}" />
+            <path d="M 827 30 H 877 V 37 H 885 V 46 H 891 V 70 H 885 V 79 H 877 V 86 H 827 V 79 H 819 V 70 H 813 V 46 H 819 V 37 H 827 Z" fill="none" stroke="${c2}" stroke-width="${sw(0.9)}" />
+            <path d="${diamond(852, 24, 7, 3.5)}" fill="${c2}" />
+            <path d="${diamond(852, 92, 7, 3.5)}" fill="${c2}" />
+          `;
+        }
+      },
+      {
+        id: 2,
+        name: 'الطراز الأندلسي المقوّس',
+        category: 'heritage',
+        categoryLabel: 'تراثي مزخرف',
+        desc: 'إطار بأطراف قوسية مفصّصة مستوحاة من عقود الأندلس، مع جامة رباعية الفصوص لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <path d="M 54 24 H 742 C 754 24, 756 38, 766 44 C 776 50, 778 58, 778 58 C 778 58, 776 66, 766 72 C 756 78, 754 92, 742 92 H 54 C 42 92, 40 78, 30 72 C 20 66, 18 58, 18 58 C 18 58, 20 50, 30 44 C 40 38, 42 24, 54 24 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+            <path d="M 58 30 H 738 C 747 30, 750 42, 759 47 C 766 51, 770 58, 770 58 C 770 58, 766 65, 759 69 C 750 74, 747 86, 738 86 H 58 C 49 86, 46 74, 37 69 C 30 65, 26 58, 26 58 C 26 58, 30 51, 37 47 C 46 42, 49 30, 58 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <circle cx="44" cy="58" r="2.8" fill="${c}" />
+            <circle cx="752" cy="58" r="2.8" fill="${c}" />
+            <path d="M 374 24 Q 386 12, 398 18 Q 410 12, 422 24" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <circle cx="398" cy="14" r="2.2" fill="${c}" />
+            <path d="M 374 92 Q 386 104, 398 98 Q 410 104, 422 92" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <path d="M 780 58 Q 792 52, 804 58 Q 792 64, 780 58 Z" fill="none" stroke="${c}" stroke-width="${sw(1.1)}" />
+            ${NUM_FRAMES.quatrefoil(c2)}
+          `;
+        }
+      },
+      {
+        id: 3,
+        name: 'الزخرفة الهندسية النجمية',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'إطار مزدوج تحفّ به نجمتان ثمانيتان في الطرفين، ويُحيط برقم الصفحة إطار نجمة ثمانية متكاملة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <rect x="40" y="25" width="716" height="66" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+            <rect x="46" y="31" width="704" height="54" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <path d="${star8Path(40, 58, 17, 10.5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.5)}" />
+            <path d="${star8Path(40, 58, 8, 4.5)}" fill="${c}" />
+            <path d="${star8Path(756, 58, 17, 10.5)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.5)}" />
+            <path d="${star8Path(756, 58, 8, 4.5)}" fill="${c}" />
+            <line x1="90" y1="20" x2="706" y2="20" stroke="${c}" stroke-width="${sw(0.8)}" stroke-dasharray="14 5 3 5" />
+            <line x1="90" y1="96" x2="706" y2="96" stroke="${c}" stroke-width="${sw(0.8)}" stroke-dasharray="14 5 3 5" />
+            <line x1="773" y1="55" x2="808" y2="55" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <line x1="773" y1="61" x2="808" y2="61" stroke="${c}" stroke-width="${sw(0.9)}" />
+            ${NUM_FRAMES.star8(c2)}
+            <circle cx="852" cy="58" r="24" fill="none" stroke="${c}" stroke-width="${sw(0.75)}" stroke-dasharray="2 3" />
+          `;
+        }
+      },
+      {
+        id: 4,
+        name: 'الطراز العثماني الكلاسيكي',
+        category: 'heritage',
+        categoryLabel: 'تراثي مزخرف',
+        desc: 'خرطوشة عثمانية انسيابية ذات نهايات مدبّبة وتاج علوي رقيق، مع شمسة دائرية مزدوجة لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            ${MAIN_FRAMES.ogee(c)}
+            <path d="M 20 58 C 12 53, 10 58, 10 58 C 10 58, 12 63, 20 58 Z" fill="${c}" />
+            <path d="M 776 58 C 784 53, 786 58, 786 58 C 786 58, 784 63, 776 58 Z" fill="${c}" />
+            ${ACCENTS.crestArch(c)}
+            <line x1="786" y1="58" x2="808" y2="58" stroke="${c}" stroke-width="${sw(1.1)}" />
+            ${NUM_FRAMES.shamsaCircle(c2)}
+            <path d="M 852 15 L 855 21 L 852 24 L 849 21 Z" fill="${c}" />
+            <path d="M 852 101 L 855 95 L 852 92 L 849 95 Z" fill="${c}" />
+          `;
+        }
+      },
+      {
+        id: 5,
+        name: 'الشريط المجدول (الزنجير)',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'حاشية علوية وسفلية بزخرفة السلسلة المجدولة التراثية مع أقفال معيّنة، وربع حزب لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          let chainTop = '';
+          let chainBot = '';
+          for (let x = 52; x <= 748; x += 24) {
+            chainTop += `<path d="M ${x - 12} 24 L ${x} 19 L ${x + 12} 24 L ${x} 29 Z" fill="none" stroke="${c}" stroke-width="${sw(1)}" /><circle cx="${x}" cy="24" r="1.4" fill="${c}" />`;
+            chainBot += `<path d="M ${x - 12} 92 L ${x} 87 L ${x + 12} 92 L ${x} 97 Z" fill="none" stroke="${c}" stroke-width="${sw(1)}" /><circle cx="${x}" cy="92" r="1.4" fill="${c}" />`;
+          }
+          return `
+            <rect x="28" y="29" width="740" height="58" fill="none" stroke="${c}" stroke-width="${sw(1.6)}" />
+            <line x1="28" y1="19" x2="768" y2="19" stroke="${c}" stroke-width="${sw(1.2)}" />
+            <line x1="28" y1="97" x2="768" y2="97" stroke="${c}" stroke-width="${sw(1.2)}" />
+            ${chainTop}${chainBot}
+            <line x1="22" y1="19" x2="22" y2="97" stroke="${c}" stroke-width="${sw(2)}" />
+            <line x1="774" y1="19" x2="774" y2="97" stroke="${c}" stroke-width="${sw(2)}" />
+            <path d="${diamond(25, 58, 5, 10)}" fill="${c}" />
+            <path d="${diamond(771, 58, 5, 10)}" fill="${c}" />
+            ${BRIDGES.dashed(c)}
+            ${NUM_FRAMES.rubElHizb(c2)}
+          `;
+        }
+      },
+      {
+        id: 6,
+        name: 'طراز المخطوطات الحجازية',
+        category: 'academic',
+        categoryLabel: 'علمي رصين',
+        desc: 'تصميم رصين يجمع بين الجدول المزدوج الرفيع وزوايا مقرنصة أنيقة وخط فاصل ممتد أسفل الترويسة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            ${ACCENTS.baselineFull(c)}
+            ${MAIN_FRAMES.doubleRect(c)}
+            ${ACCENTS.cornerBrackets(c)}
+            ${NUM_FRAMES.chamferBox(c2)}
+          `;
+        }
+      },
+      {
+        id: 7,
+        name: 'الخرطوشة المذوّقة بالوريدات',
+        category: 'floral',
+        categoryLabel: 'نباتي وزهري',
+        desc: 'أقواس نباتية ناعمة تحتضن عنوان الترويسة مع وريدات متفتّحة في الأطراف، وجامة زهرية لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <path d="M 60 25 H 736 Q 758 25, 764 42 Q 774 58, 764 74 Q 758 91, 736 91 H 60 Q 38 91, 32 74 Q 22 58, 32 42 Q 38 25, 60 25 Z" fill="none" stroke="${c}" stroke-width="${sw(1.9)}" />
+            <path d="M 64 31 H 732 Q 750 31, 756 45 Q 765 58, 756 71 Q 750 85, 732 85 H 64 Q 46 85, 40 71 Q 31 58, 40 45 Q 46 31, 64 31 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+            <circle cx="26" cy="58" r="8" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <circle cx="26" cy="58" r="3.2" fill="${c}" />
+            <circle cx="770" cy="58" r="8" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <circle cx="770" cy="58" r="3.2" fill="${c}" />
+            ${ACCENTS.floralCurls(c)}
+            <line x1="779" y1="58" x2="806" y2="58" stroke="${c}" stroke-width="${sw(1.1)}" />
+            ${NUM_FRAMES.rosette8(c2)}
+          `;
+        }
+      },
+      {
+        id: 8,
+        name: 'الطراز الفاطمي المعقود',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'نهايات هندسية معقودة مستوحاة من الخط الكوفي المربّع، مع إطار مربّع معقود الزوايا لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <path d="M 48 24 H 748 V 36 H 764 V 24 H 776 V 92 H 764 V 80 H 748 V 92 H 48 V 80 H 32 V 92 H 20 V 24 H 32 V 36 H 48 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+            <rect x="54" y="31" width="688" height="54" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <rect x="26" y="46" width="16" height="24" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <rect x="31" y="53" width="6" height="10" fill="${c}" />
+            <rect x="754" y="46" width="16" height="24" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+            <rect x="759" y="53" width="6" height="10" fill="${c}" />
+            ${BRIDGES.doubleLine(c)}
+            <path d="M 818 22 H 886 V 32 H 898 V 84 H 886 V 94 H 818 V 84 H 806 V 32 H 818 Z" fill="none" stroke="${c2}" stroke-width="${sw(2)}" />
+            <rect x="814" y="30" width="76" height="56" fill="none" stroke="${c2}" stroke-width="${sw(0.9)}" />
+            <rect x="810" y="26" width="6" height="6" fill="${c2}" />
+            <rect x="888" y="26" width="6" height="6" fill="${c2}" />
+            <rect x="810" y="84" width="6" height="6" fill="${c2}" />
+            <rect x="888" y="84" width="6" height="6" fill="${c2}" />
+          `;
+        }
+      },
+      {
+        id: 9,
+        name: 'الإطار المعماري المشطوف',
+        category: 'architectural',
+        categoryLabel: 'معماري ومحرابي',
+        desc: 'إطار مشطوف الزوايا بزاوية 45 درجة مع توازن طباعي عالٍ وإطار مثمّن متناسق لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            ${MAIN_FRAMES.chamfer(c)}
+            <polygon points="20,22 32,22 20,34" fill="${c}" />
+            <polygon points="776,22 764,22 776,34" fill="${c}" />
+            <polygon points="20,94 32,94 20,82" fill="${c}" />
+            <polygon points="776,94 764,94 776,82" fill="${c}" />
+            ${ACCENTS.tripleTick(c)}
+            ${BRIDGES.dotLine(c)}
+            ${NUM_FRAMES.chamferBox(c2)}
+          `;
+        }
+      },
+      {
+        id: 10,
+        name: 'الطراز العلمي التحقيقي المعاصر',
+        category: 'academic',
+        categoryLabel: 'علمي رصين',
+        desc: 'مناسب للتحقيقات العلمية والرسائل الجامعية؛ خطوط دقيقة متوازنة مع كبسولة زخرفية لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <rect x="24" y="27" width="748" height="62" rx="10" fill="none" stroke="${c}" stroke-width="${sw(1.6)}" />
+            <rect x="30" y="33" width="736" height="50" rx="6" fill="none" stroke="${c}" stroke-width="${sw(0.75)}" />
+            <path d="M 24 44 C 14 48, 14 68, 24 72" fill="none" stroke="${c}" stroke-width="${sw(1.6)}" />
+            <path d="M 772 44 C 782 48, 782 68, 772 72" fill="none" stroke="${c}" stroke-width="${sw(1.6)}" />
+            <circle cx="16" cy="58" r="2.2" fill="${c}" />
+            <circle cx="780" cy="58" r="2.2" fill="${c}" />
+            <line x1="24" y1="99" x2="896" y2="99" stroke="${c}" stroke-width="${sw(1.1)}" />
+            <path d="${diamond(398, 99, 8, 3.2)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.1)}" />
+            <line x1="782" y1="58" x2="806" y2="58" stroke="${c}" stroke-width="${sw(1)}" />
+            ${NUM_FRAMES.pill(c2)}
+            <circle cx="822" cy="58" r="2" fill="${c}" />
+            <circle cx="882" cy="58" r="2" fill="${c}" />
+          `;
+        }
+      },
+
+      // === MODELS 11–50: 40 NEW DISTINCT CURATED MODELS ===
+      // -- Heritage (7 more to reach 10 total) --
+      composeModel(11, 'خرطوشة دار الكتب المصرية', 'heritage', 'تراثي مزخرف', 'زوايا مقعّرة على طراز مطبوعات بولاق التراثية، مع جامة مقعّرة متناظرة لرقم الصفحة.', 'notched', 'crownDiamond', 'notchedSquare', 'diamondLink'),
+      composeModel(12, 'الطراز المغربي الفاسي', 'heritage', 'تراثي مزخرف', 'إطار مفصّص بنقاط لؤلؤية علوية وسفلية مستوحى من مصاحف فاس، مع شمسة ثمانية لرقم الصفحة.', 'scalloped', 'pearlDots', 'star8', 'tripleDot'),
+      composeModel(13, 'طراز المخطوطات الشامية', 'heritage', 'تراثي مزخرف', 'لوحة تراثية بأجنحة جانبية (طابولا) مع تاج علوي، وإطار سداسي متين لرقم الصفحة.', 'tabula', 'crestArch', 'hexagon', 'dotLine'),
+      composeModel(14, 'الطراز البغدادي العباسي', 'heritage', 'تراثي مزخرف', 'خرطوشة متدرّجة تحيط بها سلسلة معيّنات رقيقة، مع شمسة دائرية منقّطة لرقم الصفحة.', 'stepped', 'chainTopBot', 'shamsaCircle', 'doubleLine'),
+      composeModel(15, 'الطراز اليمني الزبيدي', 'heritage', 'تراثي مزخرف', 'إطار شريطي مشقوق الطرفين مستلهم من عناوين مخطوطات زبيد، وجامة رباعية الفصوص للرقم.', 'ribbon', 'crownDiamond', 'quatrefoil', 'diamondLink'),
+      composeModel(16, 'طراز الخزانة القيروانية', 'heritage', 'تراثي مزخرف', 'إطار مقوّس الطرفين بزخرفة أفقية لؤلؤية، مع مربع مقعّر الزوايا لرقم الصفحة.', 'ogee', 'pearlDots', 'notchedSquare', 'dotLine'),
+      composeModel(17, 'طراز حواشي النيسابوري', 'heritage', 'تراثي مزخرف', 'إطار مزدوج بحواشٍ جانبية مشبّكة وخط فاصل تراثي ممتد، وإطار مثمّن متدرّج للرقم.', 'doubleRect', 'latticeSide', 'steppedOct', 'dashed'),
+
+      // -- Geometric (7 more to reach 10 total) --
+      composeModel(18, 'الشمسة الاثنا عشرية', 'geometric', 'هندسي إسلامي', 'إطار مشطوف بنجمتين ثمانيتين جانبيتين، تحيط برقم الصفحة شمسة هندسية ذات 12 رأساً.', 'chamfer', 'sideStars', 'star12', 'doubleLine'),
+      composeModel(19, 'اللوحة المعينيّة المزدوجة', 'geometric', 'هندسي إسلامي', 'خرطوشة مدبّبة الأطراف بتاج معيّني مزدوج، مع إطار معيّن هندسي متوازن لرقم الصفحة.', 'pointed', 'crownDiamond', 'diamondMedallion', 'diamondLink'),
+      composeModel(20, 'ربع الحزب المتشابك', 'geometric', 'هندسي إسلامي', 'إطار هندسي مزوّد بزخرفة الشيفرون المزدوجة في الطرفين، مع رمز ربع الحزب لرقم الصفحة.', 'doubleRect', 'chevronEnds', 'rubElHizb', 'dotLine'),
+      composeModel(21, 'الشبكة السداسية المتناسقة', 'geometric', 'هندسي إسلامي', 'إطار مشطوف بسلسلة معيّنات علوية وسفلية، مع إطار سداسي حاد الزوايا لرقم الصفحة.', 'chamfer', 'chainTopBot', 'hexagon', 'dashed'),
+      composeModel(22, 'الترصيع الهندسي المتدرّج', 'geometric', 'هندسي إسلامي', 'تدرّج مملوكي مع نجمتين ثمانيتين داخل الطرفين، ومربّع مزدوج رصين لرقم الصفحة.', 'stepped', 'sideStars', 'doubleSquare', 'doubleLine'),
+      composeModel(23, 'المشبّك الكوفي الجانبي', 'geometric', 'هندسي إسلامي', 'إطار مقعّر الزوايا بحواشٍ مشبّكة متقاطعة في الطرفين، ونجمة ثمانية لرقم الصفحة.', 'notched', 'latticeSide', 'star8', 'tripleDot'),
+      composeModel(24, 'الزخرفة الهرمية المتناظرة', 'geometric', 'هندسي إسلامي', 'إطار مدبّب بنمط شيفرون هندسي متكرر على الطرفين، مع إطار مثمّن مشطوف للرقم.', 'pointed', 'chevronEnds', 'chamferBox', 'dotLine'),
+
+      // -- Floral (9 more to reach 10 total) --
+      composeModel(25, 'إطار البراعم الأندلسية', 'floral', 'نباتي وزهري', 'خرطوشة مفصّصة بأقواس نباتية علوية وسفلية، مع وريدة متفتّحة ذات 8 بتلات لرقم الصفحة.', 'scalloped', 'floralCurls', 'rosette8', 'dotLine'),
+      composeModel(26, 'خرطوشة السوسن العثماني', 'floral', 'نباتي وزهري', 'أطراف قوسية ناعمة مع تاج قوس نباتي علوي، وجامة رباعية الفصوص لرقم الصفحة.', 'ogee', 'floralCurls', 'quatrefoil', 'diamondLink'),
+      composeModel(27, 'إكليل اللوتس المخطوطي', 'floral', 'نباتي وزهري', 'إطار مقعّر الزوايا بتاج نباتي متماثل في الوسط، مع شمسة دائرية لرقم الصفحة.', 'notched', 'crestArch', 'shamsaCircle', 'tripleDot'),
+      composeModel(28, 'حاشية الياسمين الدمشقي', 'floral', 'نباتي وزهري', 'إطار مستدير الزوايا بأقواس زهرية ناعمة وحبات لؤلؤية، مع وريدة ثمانية لرقم الصفحة.', 'rounded', 'floralCurls', 'rosette8', 'dotLine'),
+      composeModel(29, 'شريط النخيل الحجازي', 'floral', 'نباتي وزهري', 'إطار شريطي بأطراف مشقوقة وتفاصيل نباتية، مع شمسة ذات 12 فصاً لرقم الصفحة.', 'ribbon', 'floralCurls', 'star12', 'dashed'),
+      composeModel(30, 'جامة الوردة القاهرية', 'floral', 'نباتي وزهري', 'أقواس مفتوحة ناعمة في الطرفين مع تاج نباتي، ووريدة دائرية مزهرة لرقم الصفحة.', 'openRule', 'crestArch', 'rosette8', 'tripleDot'),
+      composeModel(31, 'الإطار النباتي المحرابي', 'floral', 'نباتي وزهري', 'إطار بأطراف نصف دائرية وتيجان نباتية دقيقة، مع جامة قوسية رباعية لرقم الصفحة.', 'mihrabEnds', 'floralCurls', 'quatrefoil', 'dotLine'),
+      composeModel(32, 'غصن التذهيب القرطبي', 'floral', 'نباتي وزهري', 'إطار مفصّص بتاج علوي رقيق وحواف مزدوجة، مع شمسة دائرية مخرّمة لرقم الصفحة.', 'scalloped', 'crestArch', 'shamsaCircle', 'diamondLink'),
+      composeModel(33, 'إطار الزنبق الرشيق', 'floral', 'نباتي وزهري', 'خطوط مقوّسة مدبّبة بنقاط لؤلؤية وزهرية، مع كبسولة مستديرة ناعمة لرقم الصفحة.', 'ogee', 'pearlDots', 'pill', 'tripleDot'),
+
+      // -- Architectural (9 more to reach 10 total) --
+      composeModel(34, 'المحراب المدبّب المزدوج', 'architectural', 'معماري ومحرابي', 'إطار محرابي الطرفين بتاج معماري علوي، مع إطار محراب مقبّب مميز لرقم الصفحة.', 'mihrabEnds', 'crestArch', 'mihrabDome', 'dotLine'),
+      composeModel(35, 'قبة المسجد النبوي التراثية', 'architectural', 'معماري ومحرابي', 'إطار مقوّس الطرفين بخط تأسيس سفلي ممتد، وإطار قبة محرابية لرقم الصفحة.', 'ogee', 'baselineFull', 'mihrabDome', 'none'),
+      composeModel(36, 'عقود الحرم المعمارية', 'architectural', 'معماري ومحرابي', 'إطار مفصّص بزوايا معمارية سميكة، مع إطار قبة محرابية متناظر لرقم الصفحة.', 'scalloped', 'cornerBrackets', 'mihrabDome', 'doubleLine'),
+      composeModel(37, 'اللوحة النقشية (طابولا أنساتا)', 'architectural', 'معماري ومحرابي', 'مستوحاة من النقوش الحجرية الإسلامية المبكرة بأذنين مثلثتين، وإطار سداسي للرقم.', 'tabula', 'cornerDots', 'hexagon', 'doubleLine'),
+      composeModel(38, 'البوابة المملوكية المقرنصة', 'architectural', 'معماري ومحرابي', 'تدرّج معماري متين بزوايا معزّزة وخط أساس، وإطار مثمّن متدرّج لرقم الصفحة.', 'stepped', 'cornerBrackets', 'steppedOct', 'dotLine'),
+      composeModel(39, 'القنطرة الأندلسية المتناظرة', 'architectural', 'معماري ومحرابي', 'طرفان مقوّسان بعمودين داخليين رقيقين وسلسلة هندسية، وإطار مثمّن مشطوف للرقم.', 'mihrabEnds', 'chainTopBot', 'chamferBox', 'doubleLine'),
+      composeModel(40, 'الإيوان السلجوقي المدبّب', 'architectural', 'معماري ومحرابي', 'إطار مدبّب الزوايا بلمسات معمارية عليا وسفلى، مع قبة محرابية لرقم الصفحة.', 'pointed', 'tripleTick', 'mihrabDome', 'dotLine'),
+      composeModel(41, 'الرواق الشامي المزدوج', 'architectural', 'معماري ومحرابي', 'جدول مزدوج بأقواس مفتوحة وقاعدة ممتدة بعرض الصفحة، مع مربع مقعّر لرقم الصفحة.', 'openRule', 'baselineFull', 'notchedSquare', 'none'),
+      composeModel(42, 'الأعمدة الحجرية المشبّكة', 'architectural', 'معماري ومحرابي', 'لوحة نقشية بأطراف مشبّكة وزوايا حادة، مع إطار مربع مزدوج لرقم الصفحة.', 'tabula', 'tripleTick', 'doubleSquare', 'doubleLine'),
+
+      // -- Academic (8 more to reach 10 total) --
+      composeModel(43, 'طراز دار المنهاج الرصين', 'academic', 'علمي رصين', 'توازن طباعي كلاسيكي بإطار مستدير الزوايا وخط سفلي ممتد وكبسولة ناعمة للرقم.', 'rounded', 'baselineFull', 'pill', 'none'),
+      composeModel(44, 'طراز التحقيقات المجمعية', 'academic', 'علمي رصين', 'خطان أفقيان مزدوجان بقوسين جانبيين دقيقين وثلاث شرطات، ومثمن مشطوف للرقم.', 'openRule', 'tripleTick', 'chamferBox', 'dotLine'),
+      composeModel(45, 'طراز الرسائل الجامعية الأنيق', 'academic', 'علمي رصين', 'إطار مزدوج رفيع بنقاط ركنية هادئة دون تشتيت للقارئ، ومربع مزدوج لرقم الصفحة.', 'doubleRect', 'cornerDots', 'doubleSquare', 'none'),
+      composeModel(46, 'طراز الموسوعات الفقهية', 'academic', 'علمي رصين', 'إطار مشطوف نظيف بخط فاصل ممتد أسفل الترويسة، وإطار سداسي واضح لرقم الصفحة.', 'chamfer', 'baselineFull', 'hexagon', 'none'),
+      composeModel(47, 'طراز الشروح الحديثية', 'academic', 'علمي رصين', 'إطار مستدير بتاج معيّني صغير جداً في المنتصف، مع دائرة شمسية بسيطة لرقم الصفحة.', 'rounded', 'crownDiamond', 'shamsaCircle', 'dotLine'),
+      composeModel(48, 'طراز المتون والمنظومات', 'academic', 'علمي رصين', 'خطوط مفتوحة بأقواس جانبية وخط لؤلؤي رقيق، مع كبسولة أنيقة لرقم الصفحة.', 'openRule', 'pearlDots', 'pill', 'tripleDot'),
+      composeModel(49, 'طراز الفهارس والمعاجم', 'academic', 'علمي رصين', 'إطار مستطيل بزوايا تثبيت بارزة (Brackets) ونظافة بصرية عالية، ومربع مزدوج للرقم.', 'doubleRect', 'cornerBrackets', 'doubleSquare', 'dashed'),
+      composeModel(50, 'طراز الطباعة العلمية الفاخرة', 'academic', 'علمي رصين', 'إطار مقعّر الزوايا بخط فاصل ممتد وثلاث شرطات متوازنة، ومثمّن متدرّج لرقم الصفحة.', 'notched', 'baselineFull', 'steppedOct', 'none')
+    ];
+
+    // ------------------------------------------------------------
+    // MODELS 51–100: 50 Colored Dual-Line Headers with Lightly-Ornamented Small Center Page Number
+    // ------------------------------------------------------------
+    const DUAL_PALETTES = [
+      { name: 'الكحلي والذهبي', c1: '#1b365d', c2: '#b08636' },
+      { name: 'العنابي والبرونزي', c1: '#6b1d2f', c2: '#b37a32' },
+      { name: 'الأخضر الأندلسي والذهبي', c1: '#164b3a', c2: '#a67c2e' },
+      { name: 'الفيروزي والنحاسي', c1: '#13505b', c2: '#b86b35' },
+      { name: 'الكستنائي والعسلي', c1: '#5c3317', c2: '#c08b3e' },
+      { name: 'البنفسجي السلطاني والذهبي', c1: '#4a235a', c2: '#b28735' },
+      { name: 'الزيتوني والرملي', c1: '#3b4d2b', c2: '#a8843e' },
+      { name: 'القرمزي والفحمي', c1: '#7d212b', c2: '#3f3b36' },
+      { name: 'الأزرق الدمشقي والفضي', c1: '#234c69', c2: '#6e8191' },
+      { name: 'الفحمي والذهبي العتيق', c1: '#23201d', c2: '#9c7329' }
+    ];
+
+    const LINE_PROFILES = [
+      {
+        key: 'boldOverThin',
+        label: 'غليظ فوق رفيع',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="68" x2="894" y2="68" stroke="${c1}" stroke-width="${sw(3.2)}" stroke-linecap="round" />
+            <line x1="26" y1="75" x2="894" y2="75" stroke="${c2}" stroke-width="${sw(1.0)}" stroke-linecap="round" />
+          `;
+        }
+      },
+      {
+        key: 'thinOverBold',
+        label: 'رفيع فوق غليظ',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="68" x2="894" y2="68" stroke="${c2}" stroke-width="${sw(1.0)}" stroke-linecap="round" />
+            <line x1="26" y1="75" x2="894" y2="75" stroke="${c1}" stroke-width="${sw(3.2)}" stroke-linecap="round" />
+          `;
+        }
+      },
+      {
+        key: 'twinHairline',
+        label: 'خطّان رفيعان متقاربان',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="69.5" x2="894" y2="69.5" stroke="${c1}" stroke-width="${sw(1.05)}" />
+            <line x1="26" y1="74.5" x2="894" y2="74.5" stroke="${c2}" stroke-width="${sw(1.05)}" />
+          `;
+        }
+      },
+      {
+        key: 'twinMedium',
+        label: 'خطّان متوسطان متقاربان',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="69" x2="894" y2="69" stroke="${c1}" stroke-width="${sw(1.85)}" />
+            <line x1="26" y1="75" x2="894" y2="75" stroke="${c2}" stroke-width="${sw(1.85)}" />
+          `;
+        }
+      },
+      {
+        key: 'twinBold',
+        label: 'خطّان غليظان متقاربان',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="68" x2="894" y2="68" stroke="${c1}" stroke-width="${sw(3.0)}" />
+            <line x1="26" y1="76" x2="894" y2="76" stroke="${c2}" stroke-width="${sw(3.0)}" />
+          `;
+        }
+      },
+      {
+        key: 'heavyOverHair',
+        label: 'عريض جداً فوق شعري',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="67.5" x2="894" y2="67.5" stroke="${c1}" stroke-width="${sw(4.4)}" />
+            <line x1="26" y1="75.5" x2="894" y2="75.5" stroke="${c2}" stroke-width="${sw(0.85)}" />
+          `;
+        }
+      },
+      {
+        key: 'hairOverHeavy',
+        label: 'شعري فوق عريض جداً',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="67.5" x2="894" y2="67.5" stroke="${c2}" stroke-width="${sw(0.85)}" />
+            <line x1="26" y1="75.5" x2="894" y2="75.5" stroke="${c1}" stroke-width="${sw(4.4)}" />
+          `;
+        }
+      },
+      {
+        key: 'boldOverDashed',
+        label: 'غليظ فوق رفيع متقطّع',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="68.5" x2="894" y2="68.5" stroke="${c1}" stroke-width="${sw(2.8)}" />
+            <line x1="26" y1="75.5" x2="894" y2="75.5" stroke="${c2}" stroke-width="${sw(1.15)}" stroke-dasharray="7 4" />
+          `;
+        }
+      },
+      {
+        key: 'dottedOverBold',
+        label: 'منقّط ناعم فوق غليظ',
+        render(c1, c2) {
+          return `
+            <line x1="26" y1="68" x2="894" y2="68" stroke="${c2}" stroke-width="${sw(1.8)}" stroke-dasharray="1.5 6.5" stroke-linecap="round" />
+            <line x1="26" y1="75" x2="894" y2="75" stroke="${c1}" stroke-width="${sw(2.9)}" />
+          `;
+        }
+      },
+      {
+        key: 'endedPair',
+        label: 'خطّان متباينان بنهايتين معيّنتين',
+        render(c1, c2) {
+          return `
+            <line x1="34" y1="69" x2="886" y2="69" stroke="${c1}" stroke-width="${sw(2.4)}" />
+            <line x1="34" y1="74.5" x2="886" y2="74.5" stroke="${c2}" stroke-width="${sw(1.05)}" />
+            <path d="${diamond(28, 71.7, 6, 3.8)}" fill="${c2}" />
+            <path d="${diamond(892, 71.7, 6, 3.8)}" fill="${c2}" />
+          `;
+        }
+      }
+    ];
+
+    const CENTER_FRAMES = [
+      {
+        key: 'lightOval',
+        label: 'بيضاوي رقيق',
+        render(c1, c2) {
+          return `
+            <ellipse cx="460" cy="72" rx="40" ry="22" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <ellipse cx="460" cy="72" rx="35" ry="17.5" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+            <circle cx="416" cy="72" r="2.2" fill="${c2}" />
+            <circle cx="504" cy="72" r="2.2" fill="${c2}" />
+          `;
+        }
+      },
+      {
+        key: 'lightDiamond',
+        label: 'معيّن لطيف',
+        render(c1, c2) {
+          return `
+            <path d="M 460 47 L 502 72 L 460 97 L 418 72 Z" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <path d="M 460 52 L 494 72 L 460 92 L 426 72 Z" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightHex',
+        label: 'سداسي خفيف',
+        render(c1, c2) {
+          return `
+            <polygon points="434,51 486,51 500,72 486,93 434,93 420,72" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <polygon points="437,55.5 483,55.5 494,72 483,88.5 437,88.5 426,72" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightScallop',
+        label: 'فصوص أندلسية خفيفة',
+        render(c1, c2) {
+          return `
+            <path d="M 436 51 H 484 C 492 51, 494 60, 502 65 C 507 68, 507 76, 502 79 C 494 84, 492 93, 484 93 H 436 C 428 93, 426 84, 418 79 C 413 76, 413 68, 418 65 C 426 60, 428 51, 436 51 Z" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <path d="M 439 55.5 H 481 C 487 55.5, 489 63, 496 67 C 500 69.5, 500 74.5, 496 77 C 489 81, 487 88.5, 481 88.5 H 439 C 433 88.5, 431 81, 424 77 C 420 74.5, 420 69.5, 424 67 C 431 63, 433 55.5, 439 55.5 Z" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightCircle',
+        label: 'دائرة مزدوجة منقّطة',
+        render(c1, c2) {
+          return `
+            <circle cx="460" cy="72" r="24" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <circle cx="460" cy="72" r="19.5" fill="none" stroke="${c2}" stroke-width="${sw(0.85)}" stroke-dasharray="2 3" />
+            <path d="${diamond(432, 72, 4.5, 2.6)}" fill="${c2}" />
+            <path d="${diamond(488, 72, 4.5, 2.6)}" fill="${c2}" />
+          `;
+        }
+      },
+      {
+        key: 'lightChamfer',
+        label: 'مثمّن مشطوف صغير',
+        render(c1, c2) {
+          return `
+            <polygon points="434,51 486,51 498,63 498,81 486,93 434,93 422,81 422,63" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <polygon points="437,55.5 483,55.5 493,65.5 493,78.5 483,88.5 437,88.5 427,78.5 427,65.5" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightNotch',
+        label: 'مقعّر الزوايا ناعم',
+        render(c1, c2) {
+          return `
+            <path d="M 434 51 H 486 A 9 9 0 0 0 495 60 V 84 A 9 9 0 0 0 486 93 H 434 A 9 9 0 0 0 425 84 V 60 A 9 9 0 0 0 434 51 Z" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <path d="M 437 55.5 H 483 A 7 7 0 0 0 490 62.5 V 81.5 A 7 7 0 0 0 483 88.5 H 437 A 7 7 0 0 0 430 81.5 V 62.5 A 7 7 0 0 0 437 55.5 Z" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightBracket',
+        label: 'قوسان زخرفيان خفيفان',
+        render(c1, c2) {
+          return `
+            <rect x="424" y="53" width="72" height="38" fill="#ffffff" stroke="none" />
+            <path d="M 434 52 C 422 57, 420 66, 417 72 C 420 78, 422 87, 434 92" fill="none" stroke="${c1}" stroke-width="${sw(1.7)}" />
+            <path d="M 486 52 C 498 57, 500 66, 503 72 C 500 78, 498 87, 486 92" fill="none" stroke="${c1}" stroke-width="${sw(1.7)}" />
+            <path d="M 438 56 C 429 60, 427 67, 425 72 C 427 77, 429 84, 438 88" fill="none" stroke="${c2}" stroke-width="${sw(0.85)}" />
+            <path d="M 482 56 C 491 60, 493 67, 495 72 C 493 77, 491 84, 482 88" fill="none" stroke="${c2}" stroke-width="${sw(0.85)}" />
+            <circle cx="460" cy="52" r="1.8" fill="${c2}" />
+            <circle cx="460" cy="92" r="1.8" fill="${c2}" />
+          `;
+        }
+      },
+      {
+        key: 'lightStar8',
+        label: 'نجمة ثمانية خفيفة',
+        render(c1, c2) {
+          return `
+            <path d="${star8Path(460, 72, 27, 21)}" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.4)}" />
+            <circle cx="460" cy="72" r="17.5" fill="#ffffff" stroke="${c2}" stroke-width="${sw(0.85)}" />
+          `;
+        }
+      },
+      {
+        key: 'lightPill',
+        label: 'كبسولة ناعمة بتاج نقطي',
+        render(c1, c2) {
+          return `
+            <rect x="422" y="53" width="76" height="38" rx="19" fill="#ffffff" stroke="${c1}" stroke-width="${sw(1.5)}" />
+            <rect x="427" y="57.5" width="66" height="29" rx="14.5" fill="none" stroke="${c2}" stroke-width="${sw(0.8)}" />
+            <path d="${diamond(460, 53, 5, 2.5)}" fill="${c2}" />
+            <path d="${diamond(460, 91, 5, 2.5)}" fill="${c2}" />
+          `;
+        }
+      }
+    ];
+
+    // Generate 50 unique, well-distributed dual-line colored models (51 to 100)
+    for (let i = 0; i < 50; i++) {
+      const id = 51 + i;
+      const lineProf = LINE_PROFILES[i % 10];
+      // Offset center frame & palette indices so all 50 combinations are unique
+      const frameProf = CENTER_FRAMES[(Math.floor(i / 10) * 2 + (i % 10)) % 10];
+      const pal = DUAL_PALETTES[(i + Math.floor(i / 5)) % 10];
+
+      MODELS.push({
+        id,
+        layout: 'dualline',
+        name: `خطّان (${lineProf.label}) — إطار ${frameProf.label}`,
+        category: 'dualline',
+        categoryLabel: 'خطّان ملوّنان بالوسط',
+        palette: pal,
+        desc: `خطّان متقاربان ملوّنان (${pal.name}) بنمط ${lineProf.label}، يتوسطهما إطار زخرفي خفيف (${frameProf.label}) لرقم الصفحة.`,
+        buildDualOrnament(c1, c2, cFrame) {
+          const cf1 = cFrame || c1;
+          const cf2 = cFrame || c2;
+          return `${lineProf.render(c1, c2)}${frameProf.render(cf1, cf2)}`;
+        }
+      });
+    }
+
+    // === MODELS 101–103: Selected Geometric Additions (formerly #33, #35, #36) ===
+    MODELS.push(
+      {
+        id: 101,
+        name: 'الزخرفة الكوفية المتعرّجة (الدرج)',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'حافة علوية متدرّجة بأسلوب الكوفي الهندسي وخط سفلي مزدوج، مع مربع كوفي معزّز الزوايا لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          let zig = '';
+          for (let x = 40; x <= 740; x += 36) {
+            zig += `L ${x} 22 L ${x + 18} 22 L ${x + 18} 28 L ${x + 36} 28 `;
+          }
+          return `
+            <path d="M 24 28 ${zig}" fill="none" stroke="${c}" stroke-width="${sw(1.25)}" />
+            <line x1="24" y1="88" x2="776" y2="88" stroke="${c}" stroke-width="${sw(2.2)}" />
+            <line x1="24" y1="93" x2="776" y2="93" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <rect x="812" y="24" width="80" height="66" fill="none" stroke="${c2}" stroke-width="${sw(2)}" />
+            <path d="M 812 36 H 824 V 24 M 892 36 H 880 V 24 M 812 78 H 824 V 90 M 892 78 H 880 V 90" fill="none" stroke="${c2}" stroke-width="${sw(1.4)}" />
+          `;
+        }
+      },
+      {
+        id: 102,
+        name: 'إطار الأسهم المتقابلة (الشيفرون)',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'خطان متوازيان تحفّ بهما زخرفة أسهم هندسية متجهة للداخل، مع إطار مثمّن مشطوف متين لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <path d="M 38 28 H 760 M 38 88 H 760" stroke="${c}" stroke-width="${sw(1.8)}" />
+            <path d="M 24 38 L 40 58 L 24 78 M 34 38 L 50 58 L 34 78" fill="none" stroke="${c}" stroke-width="${sw(1.45)}" />
+            <path d="M 774 38 L 758 58 L 774 78 M 764 38 L 748 58 L 764 78" fill="none" stroke="${c}" stroke-width="${sw(1.45)}" />
+            <polygon points="824,24 880,24 894,38 894,78 880,92 824,92 810,78 810,38" fill="none" stroke="${c2}" stroke-width="${sw(1.9)}" />
+            <polygon points="828,30 876,30 888,42 888,74 876,86 828,86 816,74 816,42" fill="none" stroke="${c2}" stroke-width="${sw(0.9)}" />
+          `;
+        }
+      },
+      {
+        id: 103,
+        name: 'البرواز السداسي الممدود',
+        category: 'geometric',
+        categoryLabel: 'هندسي إسلامي',
+        desc: 'إطار سداسي ممدود مزدوج الخط بعرض الترويسة، يتصل بشارة سداسية مصغّرة متطابقة لرقم الصفحة.',
+        buildOrnament(c, c2 = c) {
+          return `
+            <polygon points="48,26 752,26 776,58 752,90 48,90 24,58" fill="none" stroke="${c}" stroke-width="${sw(1.95)}" />
+            <polygon points="52,32 748,32 768,58 748,84 52,84 32,58" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+            <line x1="776" y1="58" x2="810" y2="58" stroke="${c}" stroke-width="${sw(1.2)}" />
+            <polygon points="828,26 876,26 894,58 876,90 828,90 810,58" fill="none" stroke="${c2}" stroke-width="${sw(1.95)}" />
+            <polygon points="832,32 872,32 887,58 872,84 832,84 817,58" fill="none" stroke="${c2}" stroke-width="${sw(0.9)}" />
+          `;
+        }
+      }
+    );
+
+    // ------------------------------------------------------------
+    // MODELS 104–153: 50 CONNECTED-FRAME MODELS (Unified Frame + Fused Page-Number Cell)
+    // Canonical Even: titleX = 413, numX = 851 (far right); Odd mirrors horizontally (titleX = 507, numX = 69)
+    // ------------------------------------------------------------
+    const CONN_OUTER = {
+      stepped: {
+        label: 'مملوكي متدرّج',
+        render: (c) => `
+          <path d="M 40 22 H 880 V 30 H 890 V 40 H 898 V 76 H 890 V 86 H 880 V 94 H 40 V 86 H 30 V 76 H 22 V 40 H 30 V 30 H 40 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 46 28 H 874 V 35 H 883 V 44 H 891 V 72 H 883 V 81 H 874 V 88 H 46 V 81 H 37 V 72 H 29 V 44 H 37 V 35 H 46 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      lobed: {
+        label: 'أندلسي مفصّص',
+        render: (c) => `
+          <path d="M 54 24 H 866 C 878 24, 880 38, 890 44 C 900 50, 900 66, 890 72 C 880 78, 878 92, 866 92 H 54 C 42 92, 40 78, 30 72 C 20 66, 20 50, 30 44 C 40 38, 42 24, 54 24 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 58 30 H 862 C 871 30, 874 42, 882 47 C 891 52, 891 64, 882 69 C 874 74, 871 86, 862 86 H 58 C 49 86, 46 74, 38 69 C 29 64, 29 52, 38 47 C 46 42, 49 30, 58 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      pointed: {
+        label: 'سداسي ممدود',
+        render: (c) => `
+          <polygon points="50,24 870,24 898,58 870,92 50,92 22,58" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <polygon points="54,30 866,30 890,58 866,86 54,86 30,58" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      ogee: {
+        label: 'عثماني مقوّس',
+        render: (c) => `
+          <path d="M 64 25 H 856 C 874 25, 880 44, 898 58 C 880 72, 874 91, 856 91 H 64 C 46 91, 40 72, 22 58 C 40 44, 46 25, 64 25 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 68 31 H 852 C 867 31, 873 47, 888 58 C 873 69, 867 85, 852 85 H 68 C 53 85, 47 69, 32 58 C 47 47, 53 31, 68 31 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      chamfer: {
+        label: 'مثمّن مشطوف',
+        render: (c) => `
+          <polygon points="38,22 882,22 900,40 900,76 882,94 38,94 20,76 20,40" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <polygon points="43,28 877,28 893,44 893,72 877,88 43,88 27,72 27,44" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      notched: {
+        label: 'مقعّر الزوايا',
+        render: (c) => `
+          <path d="M 38 22 H 882 A 16 16 0 0 0 898 38 V 78 A 16 16 0 0 0 882 94 H 38 A 16 16 0 0 0 22 78 V 38 A 16 16 0 0 0 38 22 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 43 28 H 877 A 14 14 0 0 0 892 43 V 73 A 14 14 0 0 0 877 88 H 43 A 14 14 0 0 0 28 73 V 43 A 14 14 0 0 0 43 28 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      doubleRect: {
+        label: 'جدول مخطوطي مزدوج',
+        render: (c) => `
+          <rect x="24" y="24" width="872" height="68" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="30" y="30" width="860" height="56" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      rounded: {
+        label: 'علمي مستدير الزوايا',
+        render: (c) => `
+          <rect x="24" y="25" width="872" height="66" rx="14" fill="none" stroke="${c}" stroke-width="${sw(1.9)}" />
+          <rect x="30" y="31" width="860" height="54" rx="10" fill="none" stroke="${c}" stroke-width="${sw(0.8)}" />`
+      },
+      ribbon: {
+        label: 'شريطي مشقوق الطرفين',
+        render: (c) => `
+          <path d="M 22 24 H 898 L 884 58 L 898 92 H 22 L 36 58 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 32 30 H 888 L 876 58 L 888 86 H 32 L 44 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      kuficStep: {
+        label: 'كوفي معقود الطرفين',
+        render: (c) => `
+          <path d="M 46 24 H 874 V 36 H 890 V 24 H 900 V 92 H 890 V 80 H 874 V 92 H 46 V 80 H 30 V 92 H 20 V 24 H 30 V 36 H 46 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="52" y="31" width="816" height="54" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      }
+    };
+
+    const CONN_DIVIDER = {
+      doubleDiamond: {
+        label: 'بفاصل مزدوج ومعيّن',
+        render: (c) => `
+          <line x1="801" y1="24" x2="801" y2="92" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <line x1="807" y1="24" x2="807" y2="92" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <path d="${diamond(804, 58, 7, 11)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <circle cx="804" cy="58" r="2.2" fill="${c}" />`
+      },
+      curvedArch: {
+        label: 'بقوسين متقابلين',
+        render: (c) => `
+          <path d="M 804 24 C 794 36, 794 48, 804 58 C 794 68, 794 80, 804 92" fill="none" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <path d="M 804 24 C 814 36, 814 48, 804 58 C 814 68, 814 80, 804 92" fill="none" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <circle cx="804" cy="58" r="2.6" fill="${c}" />`
+      },
+      star8Bar: {
+        label: 'بفاصل نجمة ثمانية',
+        render: (c) => `
+          <line x1="801" y1="24" x2="801" y2="92" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <line x1="807" y1="24" x2="807" y2="92" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <path d="${star8Path(804, 58, 12.5, 7)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <circle cx="804" cy="58" r="2.3" fill="${c}" />`
+      },
+      braidBar: {
+        label: 'بعمود جديلة ثلاثية',
+        render: (c) => `
+          <line x1="799" y1="26" x2="799" y2="90" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <line x1="809" y1="26" x2="809" y2="90" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <path d="${diamond(804, 43, 4.5, 7)} ${diamond(804, 58, 4.5, 7)} ${diamond(804, 73, 4.5, 7)}" fill="none" stroke="${c}" stroke-width="${sw(1)}" />`
+      },
+      kuficPillar: {
+        label: 'بعمود عقدة كوفية',
+        render: (c) => `
+          <line x1="798" y1="24" x2="798" y2="92" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <line x1="810" y1="24" x2="810" y2="92" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <rect x="801" y="46" width="6" height="24" fill="none" stroke="${c}" stroke-width="${sw(1.1)}" />
+          <rect x="802.5" y="54" width="3" height="8" fill="${c}" />`
+      },
+      bevelPillar: {
+        label: 'بحاجز مشطوف',
+        render: (c) => `
+          <path d="M 796 24 L 804 32 L 812 24 M 796 92 L 804 84 L 812 92" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+          <line x1="801" y1="30" x2="801" y2="86" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <line x1="807" y1="30" x2="807" y2="86" stroke="${c}" stroke-width="${sw(1.4)}" />`
+      },
+      tripleDotBar: {
+        label: 'بقاطع نقطي ثلاثي',
+        render: (c) => `
+          <line x1="804" y1="24" x2="804" y2="92" stroke="${c}" stroke-width="${sw(1.6)}" />
+          <circle cx="804" cy="44" r="2.6" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.1)}" />
+          <circle cx="804" cy="58" r="3.2" fill="${c}" />
+          <circle cx="804" cy="72" r="2.6" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.1)}" />`
+      },
+      curvedSingle: {
+        label: 'بقوس ناعم مزدوج',
+        render: (c) => `
+          <path d="M 804 25 C 796 42, 796 74, 804 91" fill="none" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <path d="M 808 31 C 801 45, 801 71, 808 85" fill="none" stroke="${c}" stroke-width="${sw(0.8)}" />
+          <circle cx="804" cy="25" r="2.1" fill="${c}" />
+          <circle cx="804" cy="91" r="2.1" fill="${c}" />`
+      },
+      chevronBar: {
+        label: 'بأسهم شيفرون وسطية',
+        render: (c) => `
+          <line x1="804" y1="24" x2="804" y2="92" stroke="${c}" stroke-width="${sw(1.5)}" />
+          <path d="M 796 44 L 804 58 L 796 72 M 812 44 L 804 58 L 812 72" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" />`
+      },
+      pearlBar: {
+        label: 'بخط لؤلؤي رفيع',
+        render: (c) => `
+          <line x1="800" y1="26" x2="800" y2="90" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <line x1="804" y1="30" x2="804" y2="86" stroke="${c}" stroke-width="${sw(1.9)}" stroke-dasharray="1.5 6" stroke-linecap="round" />
+          <line x1="808" y1="26" x2="808" y2="90" stroke="${c}" stroke-width="${sw(0.9)}" />`
+      }
+    };
+
+    const CONN_ACCENT = {
+      crownDiamond: (c) => `
+        <path d="${diamond(413, 23, 12, 4.8)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.2)}" />
+        <path d="${diamond(413, 23, 4, 2)}" fill="${c}" />
+        <path d="${diamond(413, 93, 12, 4.8)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.2)}" />
+        <path d="${diamond(413, 93, 4, 2)}" fill="${c}" />`,
+      crestArch: (c) => `
+        <path d="M 374 24 C 390 24, 401 13, 413 10 C 425 13, 436 24, 452 24" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" />
+        <circle cx="413" cy="18" r="2.2" fill="${c}" />`,
+      baselineFull: (c) => `
+        <line x1="22" y1="100" x2="898" y2="100" stroke="${c}" stroke-width="${sw(1.5)}" />
+        <line x1="22" y1="104" x2="898" y2="104" stroke="${c}" stroke-width="${sw(0.7)}" />`,
+      cornerBrackets: (c) => `
+        <path d="M 19 38 V 19 H 42 M 901 38 V 19 H 878 M 19 78 V 97 H 42 M 901 78 V 97 H 878" fill="none" stroke="${c}" stroke-width="${sw(2.2)}" />`,
+      clean: () => ''
+    };
+
+    // First 10 connected models (104–113): our 10 bespoke showcase designs
+    const BESPOKE_CONNECTED = [
+      {
+        name: 'الطراز المملوكي المتدرّج المتّصل',
+        desc: 'خرطوشة مملوكية واحدة متدرّجة الزوايا تضم النص والرقم بفاصل عمودي مزدوج ومعيّن.',
+        build: (c, c2 = c) => CONN_OUTER.stepped.render(c) + CONN_DIVIDER.doubleDiamond.render(c2) + CONN_ACCENT.crownDiamond(c)
+      },
+      {
+        name: 'الطراز الأندلسي المقوّس المتّصل',
+        desc: 'إطار أندلسي مفصّص متصل تماماً يفصل فيه قوسان متقابلان خانة الرقم عن متن الترويسة.',
+        build: (c, c2 = c) => CONN_OUTER.lobed.render(c) + CONN_DIVIDER.curvedArch.render(c2) + CONN_ACCENT.crestArch(c)
+      },
+      {
+        name: 'الإطار النجمي الهندسي المتّصل',
+        desc: 'إطار مزدوج موحّد تحفّ بطرفيه نجمتان ثمانيتان وتتربّع ثالثة على الفاصل المتّصل بالرقم.',
+        build: (c) => `
+          <rect x="34" y="25" width="852" height="66" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="40" y="31" width="840" height="54" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          ${CONN_DIVIDER.star8Bar.render(c)}
+          <path d="${star8Path(34, 58, 15, 9)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <path d="${star8Path(34, 58, 6.5, 3.5)}" fill="${c}" />
+          <path d="${star8Path(886, 58, 15, 9)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.4)}" />
+          <path d="${star8Path(886, 58, 6.5, 3.5)}" fill="${c}" />`
+      },
+      {
+        name: 'الخرطوشة العثمانية المتّصلة بالشمسة',
+        desc: 'خرطوشة عثمانية انسيابية تندمج مباشرةً بشمسة دائرية مزدوجة لرقم الصفحة دون فجوة.',
+        build: (c) => `
+          <path d="M 68 26 H 826 V 90 H 68 C 48 90, 40 70, 22 58 C 40 46, 48 26, 68 26 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 72 32 H 820 V 84 H 72 C 55 84, 47 68, 32 58 C 47 48, 55 32, 72 32 Z" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          ${CONN_ACCENT.crestArch(c)}
+          <circle cx="851" cy="58" r="38" fill="#ffffff" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <circle cx="851" cy="58" r="32" fill="none" stroke="${c}" stroke-width="${sw(0.9)}" />
+          <circle cx="851" cy="58" r="35" fill="none" stroke="${c}" stroke-width="${sw(1.3)}" stroke-dasharray="1.5 6" stroke-linecap="round" />`
+      },
+      {
+        name: 'الشريط المجدول (الزنجير) المتّصل',
+        desc: 'زخرفة السلسلة المجدولة التراثية ممتدة بالكامل أعلى وأسفل العنوان والرقم مع عمود جديلة فاصل.',
+        build: (c) => {
+          let ct = '', cb = '';
+          for (let x = 44; x <= 876; x += 24) {
+            ct += `<path d="M ${x - 12} 24 L ${x} 19 L ${x + 12} 24 L ${x} 29 Z" fill="none" stroke="${c}" stroke-width="${sw(1)}" /><circle cx="${x}" cy="24" r="1.3" fill="${c}" />`;
+            cb += `<path d="M ${x - 12} 92 L ${x} 87 L ${x + 12} 92 L ${x} 97 Z" fill="none" stroke="${c}" stroke-width="${sw(1)}" /><circle cx="${x}" cy="92" r="1.3" fill="${c}" />`;
+          }
+          return `
+            <rect x="26" y="29" width="868" height="58" fill="none" stroke="${c}" stroke-width="${sw(1.7)}" />
+            <line x1="26" y1="19" x2="894" y2="19" stroke="${c}" stroke-width="${sw(1.2)}" />
+            <line x1="26" y1="97" x2="894" y2="97" stroke="${c}" stroke-width="${sw(1.2)}" />
+            ${ct}${cb}
+            <line x1="20" y1="19" x2="20" y2="97" stroke="${c}" stroke-width="${sw(2)}" />
+            <line x1="900" y1="19" x2="900" y2="97" stroke="${c}" stroke-width="${sw(2)}" />
+            ${CONN_DIVIDER.braidBar.render(c)}`;
+        }
+      },
+      {
+        name: 'طراز المخطوطات الحجازية المتّصل',
+        desc: 'جدول مخطوطي موحّد بزوايا مقرنصة سميكة وخط فاصل سفلي ممتد وقاطع مزدوج للرقم.',
+        build: (c, c2 = c) => CONN_OUTER.doubleRect.render(c) + CONN_ACCENT.cornerBrackets(c) + CONN_ACCENT.baselineFull(c) + CONN_DIVIDER.tripleDotBar.render(c2)
+      },
+      {
+        name: 'الخرطوشة المذوّقة بالوريدات المتّصلة',
+        desc: 'أقواس نباتية ناعمة تندمج مباشرةً في جامة دائرية مزهرة بثماني بتلات لرقم الصفحة.',
+        build: (c) => {
+          let petals = '';
+          for (let i = 0; i < 8; i++) {
+            const ang = (i * 45) * Math.PI / 180;
+            petals += `<circle cx="${(851 + Math.cos(ang) * 30).toFixed(1)}" cy="${(58 + Math.sin(ang) * 30).toFixed(1)}" r="9.5" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.3)}" />`;
+          }
+          return `
+            <path d="M 58 25 H 824 V 91 H 58 Q 36 91, 30 74 Q 20 58, 30 42 Q 36 25, 58 25 Z" fill="none" stroke="${c}" stroke-width="${sw(1.9)}" />
+            <path d="M 62 31 H 818 V 85 H 62 Q 44 85, 38 71 Q 29 58, 38 45 Q 44 31, 62 31 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+            ${petals}
+            <circle cx="851" cy="58" r="28" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.7)}" />
+            <circle cx="851" cy="58" r="23" fill="none" stroke="${c}" stroke-width="${sw(0.8)}" />`;
+        }
+      },
+      {
+        name: 'الطراز الفاطمي الكوفي المعقود المتّصل',
+        desc: 'إطار كوفي معقود الطرفين يمتد كوحدة واحدة مع عمود عقدة كوفية متدرّجة لرقم الصفحة.',
+        build: (c, c2 = c) => CONN_OUTER.kuficStep.render(c) + CONN_DIVIDER.kuficPillar.render(c2)
+      },
+      {
+        name: 'الإطار المعماري المشطوف المتّصل',
+        desc: 'برواز مثمّن مشطوف الزوايا مع حاجز هندسي مشطوف يفصل خانة الرقم المتّصلة بتناسق.',
+        build: (c, c2 = c) => CONN_OUTER.chamfer.render(c) + CONN_DIVIDER.bevelPillar.render(c2) + CONN_ACCENT.crownDiamond(c)
+      },
+      {
+        name: 'الطراز العلمي التحقيقي المتّصل',
+        desc: 'إطار مستدير الزوايا مزدوج الخط مقسوم بحاجز قوسي ناعم لرقم الصفحة وخط تأسيس سفلي.',
+        build: (c, c2 = c) => CONN_OUTER.rounded.render(c) + CONN_DIVIDER.curvedSingle.render(c2) + CONN_ACCENT.baselineFull(c)
+      }
+    ];
+
+    BESPOKE_CONNECTED.forEach((item, idx) => {
+      MODELS.push({
+        id: 104 + idx,
+        layout: 'connected',
+        name: item.name,
+        category: 'connected',
+        categoryLabel: 'إطار متّصل بالرقم',
+        desc: item.desc,
+        buildOrnament: item.build
+      });
+    });
+
+    // Remaining 40 unique connected models (114–153)
+    const OUTER_KEYS = Object.keys(CONN_OUTER);
+    const DIV_KEYS = Object.keys(CONN_DIVIDER);
+    const ACC_KEYS = ['crownDiamond', 'crestArch', 'baselineFull', 'cornerBrackets', 'clean'];
+
+    for (let i = 0; i < 40; i++) {
+      const id = 114 + i;
+      const oKey = OUTER_KEYS[i % 10];
+      // Ensure distinct divider pairing from the first 10 bespoke models
+      const dKey = DIV_KEYS[(Math.floor(i / 10) * 2 + (i % 10) + 3) % 10];
+      const aKey = ACC_KEYS[(i + Math.floor(i / 4)) % 5];
+      const outer = CONN_OUTER[oKey];
+      const div = CONN_DIVIDER[dKey];
+
+      MODELS.push({
+        id,
+        layout: 'connected',
+        name: `إطار متّصل (${outer.label}) — ${div.label}`,
+        category: 'connected',
+        categoryLabel: 'إطار متّصل بالرقم',
+        desc: `إطار موحّد متّصل بنمط ${outer.label} يدمج خانة رقم الصفحة ${div.label} بتناظر تام بين الزوجية والفردية.`,
+        buildOrnament(c, c2 = c) {
+          return `${outer.render(c)}${div.render(c2)}${CONN_ACCENT[aKey](c)}`;
+        }
+      });
+    }
+
+    // ------------------------------------------------------------
+    // MODELS 154–203: 50 ORNAMENTAL FRAMES WITH DEAD-CENTER (460, 58) PAGE-NUMBER FRAME
+    // Main frame spans x=22..898, y=22..94 (exact center = 460, 58)
+    // Small page-number frame sits DEAD-CENTER at (460, 58) — NOT top, NOT bottom!
+    // Right wing text at x=698, y=65; Left wing text at x=222, y=65; Page number at x=460, y=66
+    // ------------------------------------------------------------
+    const CF_OUTER = {
+      stepped: {
+        label: 'مملوكي متدرّج',
+        render: (c) => `
+          <path d="M 40 22 H 880 V 30 H 890 V 40 H 898 V 76 H 890 V 86 H 880 V 94 H 40 V 86 H 30 V 76 H 22 V 40 H 30 V 30 H 40 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 46 28 H 874 V 35 H 883 V 44 H 891 V 72 H 883 V 81 H 874 V 88 H 46 V 81 H 37 V 72 H 29 V 44 H 37 V 35 H 46 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      lobed: {
+        label: 'أندلسي مفصّص',
+        render: (c) => `
+          <path d="M 54 24 H 866 C 878 24, 880 38, 890 44 C 900 50, 900 66, 890 72 C 880 78, 878 92, 866 92 H 54 C 42 92, 40 78, 30 72 C 20 66, 20 50, 30 44 C 40 38, 42 24, 54 24 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 58 30 H 862 C 871 30, 874 42, 882 47 C 891 52, 891 64, 882 69 C 874 74, 871 86, 862 86 H 58 C 49 86, 46 74, 38 69 C 29 64, 29 52, 38 47 C 46 42, 49 30, 58 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      pointed: {
+        label: 'سداسي ممدود',
+        render: (c) => `
+          <polygon points="50,24 870,24 898,58 870,92 50,92 22,58" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <polygon points="54,30 866,30 890,58 866,86 54,86 30,58" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      ogee: {
+        label: 'عثماني مقوّس',
+        render: (c) => `
+          <path d="M 64 25 H 856 C 874 25, 880 44, 898 58 C 880 72, 874 91, 856 91 H 64 C 46 91, 40 72, 22 58 C 40 44, 46 25, 64 25 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 68 31 H 852 C 867 31, 873 47, 888 58 C 873 69, 867 85, 852 85 H 68 C 53 85, 47 69, 32 58 C 47 47, 53 31, 68 31 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      chamfer: {
+        label: 'مثمّن مشطوف',
+        render: (c) => `
+          <polygon points="38,22 882,22 900,40 900,76 882,94 38,94 20,76 20,40" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <polygon points="43,28 877,28 893,44 893,72 877,88 43,88 27,72 27,44" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      notched: {
+        label: 'مقعّر الزوايا',
+        render: (c) => `
+          <path d="M 38 22 H 882 A 16 16 0 0 0 898 38 V 78 A 16 16 0 0 0 882 94 H 38 A 16 16 0 0 0 22 78 V 38 A 16 16 0 0 0 38 22 Z" fill="none" stroke="${c}" stroke-width="${sw(2.1)}" />
+          <path d="M 43 28 H 877 A 14 14 0 0 0 892 43 V 73 A 14 14 0 0 0 877 88 H 43 A 14 14 0 0 0 28 73 V 43 A 14 14 0 0 0 43 28 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      doubleRect: {
+        label: 'جدول مخطوطي مزدوج',
+        render: (c) => `
+          <rect x="24" y="24" width="872" height="68" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="30" y="30" width="860" height="56" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      rounded: {
+        label: 'علمي مستدير الزوايا',
+        render: (c) => `
+          <rect x="24" y="25" width="872" height="66" rx="14" fill="none" stroke="${c}" stroke-width="${sw(1.9)}" />
+          <rect x="30" y="31" width="860" height="54" rx="10" fill="none" stroke="${c}" stroke-width="${sw(0.8)}" />`
+      },
+      ribbon: {
+        label: 'شريطي مشقوق الطرفين',
+        render: (c) => `
+          <path d="M 22 24 H 898 L 884 58 L 898 92 H 22 L 36 58 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <path d="M 32 30 H 888 L 876 58 L 888 86 H 32 L 44 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      kuficStep: {
+        label: 'كوفي معقود الطرفين',
+        render: (c) => `
+          <path d="M 46 24 H 874 V 36 H 890 V 24 H 900 V 92 H 890 V 80 H 874 V 92 H 46 V 80 H 30 V 92 H 20 V 24 H 30 V 36 H 46 Z" fill="none" stroke="${c}" stroke-width="${sw(2)}" />
+          <rect x="52" y="31" width="816" height="54" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      }
+    };
+
+    // Small ornamental page-number frames centered EXACTLY at (460, 58) — dead center of the main frame!
+    const CF_NUM = {
+      oval: {
+        label: 'بيضاوي رقيق',
+        render: (c) => `
+          <ellipse cx="460" cy="58" rx="44" ry="27" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <ellipse cx="460" cy="58" rx="38" ry="21" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <circle cx="410" cy="58" r="2.2" fill="${c}" /><circle cx="510" cy="58" r="2.2" fill="${c}" />`
+      },
+      diamond: {
+        label: 'معيّن هندسي',
+        render: (c) => `
+          <path d="M 460 22 L 508 58 L 460 94 L 412 58 Z" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <path d="M 460 29 L 499 58 L 460 87 L 421 58 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      hex: {
+        label: 'سداسي متناظر',
+        render: (c) => `
+          <polygon points="432,26 488,26 504,58 488,90 432,90 416,58" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <polygon points="436,32 484,32 497,58 484,84 436,84 423,58" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      scallop: {
+        label: 'فصوص أندلسية',
+        render: (c) => `
+          <path d="M 434 26 H 486 C 495 26, 497 38, 505 46 C 511 52, 511 64, 505 70 C 497 78, 495 90, 486 90 H 434 C 425 90, 423 78, 415 70 C 409 64, 409 52, 415 46 C 423 38, 425 26, 434 26 Z" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <path d="M 438 32 H 482 C 489 32, 491 42, 498 49 C 503 53, 503 63, 498 67 C 491 74, 489 84, 482 84 H 438 C 431 84, 429 74, 422 67 C 417 63, 417 53, 422 49 C 429 42, 431 32, 438 32 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      circle: {
+        label: 'شمسة دائرية',
+        render: (c) => `
+          <circle cx="460" cy="58" r="34" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.9)}" />
+          <circle cx="460" cy="58" r="28" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <circle cx="460" cy="58" r="31" fill="none" stroke="${c}" stroke-width="${sw(1.2)}" stroke-dasharray="1.5 5.5" stroke-linecap="round" />`
+      },
+      chamfer: {
+        label: 'مثمّن مشطوف',
+        render: (c) => `
+          <polygon points="432,24 488,24 502,38 502,78 488,92 432,92 418,78 418,38" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.9)}" />
+          <polygon points="436,30 484,30 495,41 495,75 484,86 436,86 425,75 425,41" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      notch: {
+        label: 'مقعّر الزوايا',
+        render: (c) => `
+          <path d="M 432 24 H 488 A 12 12 0 0 0 500 36 V 80 A 12 12 0 0 0 488 92 H 432 A 12 12 0 0 0 420 80 V 36 A 12 12 0 0 0 432 24 Z" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <path d="M 436 30 H 484 A 10 10 0 0 0 494 40 V 76 A 10 10 0 0 0 484 86 H 436 A 10 10 0 0 0 426 76 V 40 A 10 10 0 0 0 436 30 Z" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      star8: {
+        label: 'نجمة ثمانية خفيفة',
+        render: (c) => `
+          <path d="${star8Path(460, 58, 36, 28)}" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.7)}" />
+          <circle cx="460" cy="58" r="23" fill="#ffffff" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      },
+      pill: {
+        label: 'كبسولة ناعمة',
+        render: (c) => `
+          <rect x="418" y="28" width="84" height="60" rx="30" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <rect x="424" y="34" width="72" height="48" rx="24" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />
+          <path d="${diamond(460, 28, 5, 2.5)} ${diamond(460, 88, 5, 2.5)}" fill="${c}" />`
+      },
+      steppedCenter: {
+        label: 'مملوكي متدرّج',
+        render: (c) => `
+          <path d="M 432 24 H 488 V 32 H 498 V 42 H 504 V 74 H 498 V 84 H 488 V 92 H 432 V 84 H 422 V 74 H 416 V 42 H 422 V 32 H 432 Z" fill="#ffffff" stroke="${c}" stroke-width="${sw(1.8)}" />
+          <rect x="426" y="32" width="68" height="52" fill="none" stroke="${c}" stroke-width="${sw(0.85)}" />`
+      }
+    };
+
+    const CF_ACC = {
+      sideDiamonds: (c) => `<path d="${diamond(406, 58, 5, 3)} ${diamond(514, 58, 5, 3)}" fill="${c}" />`,
+      baselineFull: (c) => `<line x1="22" y1="100" x2="898" y2="100" stroke="${c}" stroke-width="${sw(1.4)}" /><line x1="22" y1="104" x2="898" y2="104" stroke="${c}" stroke-width="${sw(0.65)}" />`,
+      cornerBrackets: (c) => `<path d="M 19 38 V 19 H 42 M 901 38 V 19 H 878 M 19 78 V 97 H 42 M 901 78 V 97 H 878" fill="none" stroke="${c}" stroke-width="${sw(2.2)}" />`,
+      verticalTie: (c) => `<line x1="460" y1="17" x2="460" y2="26" stroke="${c}" stroke-width="${sw(1.5)}" /><line x1="460" y1="90" x2="460" y2="99" stroke="${c}" stroke-width="${sw(1.5)}" />`,
+      clean: () => ''
+    };
+
+    const CF_OUTER_KEYS = Object.keys(CF_OUTER);
+    const CF_NUM_KEYS = Object.keys(CF_NUM);
+    const CF_ACC_KEYS = ['sideDiamonds', 'baselineFull', 'cornerBrackets', 'verticalTie', 'clean'];
+
+    for (let i = 0; i < 50; i++) {
+      const id = 154 + i;
+      const oKey = CF_OUTER_KEYS[i % 10];
+      const nKey = CF_NUM_KEYS[(Math.floor(i / 10) * 2 + (i % 10)) % 10];
+      const aKey = CF_ACC_KEYS[(i + Math.floor(i / 5)) % 5];
+      const outer = CF_OUTER[oKey];
+      const numBox = CF_NUM[nKey];
+
+      MODELS.push({
+        id,
+        layout: 'centered_frame',
+        name: `إطار (${outer.label}) — رقم بالمنتصف تماماً (${numBox.label})`,
+        category: 'centered_frame',
+        categoryLabel: 'إطار برقم بالوسط',
+        desc: `إطار رئيسي بنمط ${outer.label} يتوسطه تماماً في المنتصف إطار صغير (${numBox.label}) لرقم الصفحة، بين عنوان الكتاب يميناً وعنوان الباب يساراً.`,
+        buildOrnament(c, c2 = c) {
+          return `${outer.render(c)}${CF_ACC[aKey](c)}${numBox.render(c2)}`;
+        }
+      });
+    }
+
+    // === MODELS 204–253: 50 Dual-Line Colored Models with Side Page-Number Frames ===
+    for (let i = 0; i < 50; i++) {
+      const id = 204 + i;
+      const lineProf = LINE_PROFILES[i % 10];
+      const frameProf = CENTER_FRAMES[(Math.floor(i / 10) * 3 + (i % 10)) % 10];
+      const pal = DUAL_PALETTES[(i + Math.floor(i / 4) + 2) % 10];
+
+      MODELS.push({
+        id,
+        layout: 'dualline_side',
+        name: `خطّان جانبيان (${lineProf.label}) — إطار ${frameProf.label}`,
+        category: 'dualline_side',
+        categoryLabel: 'خطّان ملوّنان بالجوانب',
+        palette: pal,
+        desc: `خطّان متقاربان ملوّنان (${pal.name}) بنمط ${lineProf.label}، مع إطار زخرفي خفيف (${frameProf.label}) لرقم الصفحة في الطرف الجانبي.`,
+        buildDualSideOrnament(c1, c2, cFrame, pageType) {
+          const cf1 = cFrame || c1;
+          const cf2 = cFrame || c2;
+          const clipId = `clipDualSide_${id}_${pageType}`;
+          return `
+            <defs>
+              <clipPath id="${clipId}">
+                <rect x="0" y="0" width="850" height="116" />
+              </clipPath>
+            </defs>
+            <g clip-path="url(#${clipId})">${lineProf.render(c1, c2)}</g>
+            <g transform="translate(390, 0)">${frameProf.render(cf1, cf2)}</g>
+          `;
+        }
+      });
+    }
+
+    const QUICK_SWATCHES = [
+      { hex: '#181818', title: 'أسود طباعي' },
+      { hex: '#1b365d', title: 'كحلي علمي' },
+      { hex: '#6b1d2f', title: 'عنابي تراثي' },
+      { hex: '#164b3a', title: 'أخضر أندلسي' },
+      { hex: '#a67c2e', title: 'ذهبي مخطوطي' },
+      { hex: '#8b4513', title: 'بني كستنائي' },
+      { hex: '#1e5f74', title: 'أزرق دمشقي' },
+      { hex: '#4a4a4a', title: 'رمادي فحمي' }
+    ];
+
+    function getModelColorState(model) {
+      const isDual = model.layout === 'dualline' || model.layout === 'dualline_side';
+      const defMain = isDual ? model.palette.c1 : '#181818';
+      const defLine2 = isDual ? model.palette.c2 : '#181818';
+      const defNum = isDual ? model.palette.c1 : '#181818';
+      if (!state.modelColors[model.id]) {
+        state.modelColors[model.id] = {
+          activeTarget: 'all',
+          mainFrame: defMain,
+          line2: defLine2,
+          numFrame: defNum,
+          customMain: false,
+          customLine2: false,
+          customNum: false
+        };
+      }
+      return state.modelColors[model.id];
+    }
+
+    function isModelCustomized(modelId) {
+      const mc = state.modelColors[modelId];
+      return Boolean(mc && (mc.customMain || mc.customLine2 || mc.customNum));
+    }
+
+    function getActivePickerHex(model) {
+      const mc = getModelColorState(model);
+      if (mc.activeTarget === 'mainFrame') return mc.mainFrame;
+      if (mc.activeTarget === 'line2') return mc.line2;
+      if (mc.activeTarget === 'numFrame') return mc.numFrame;
+      return mc.mainFrame;
+    }
+
+    function generateHeaderSVG(model, pageType, forceBlank = false) {
+      const isEven = pageType === 'even';
+      const hideText = forceBlank || state.blankFrames;
+      const titleText = hideText ? '' : (isEven ? state.evenTitle : state.oddTitle);
+      const pageNum = hideText ? '' : formatDigits(isEven ? state.evenNum : state.oddNum);
+      const len = titleText.length;
+      const titleFontSize = len > 52 ? 19 : (len > 38 ? 22 : 25);
+
+      const mc = getModelColorState(model);
+      const cMain = mc.mainFrame;
+      const cNumFrame = mc.numFrame;
+      const cText = '#181818';
+
+      if (model.layout === 'centered_frame') {
+        const cfMarkup = model.buildOrnament(cMain, cNumFrame);
+        const rightText = hideText ? '' : (isEven ? state.evenTitle : state.oddTitle);
+        const leftText = hideText ? '' : (isEven ? state.oddTitle : state.evenTitle);
+        const rSize = rightText.length > 34 ? 16 : (rightText.length > 26 ? 18 : 21);
+        const lSize = leftText.length > 34 ? 16 : (leftText.length > 26 ? 18 : 21);
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 116" width="920" height="116">
+  <g>${cfMarkup}</g>
+  ${rightText ? `<text x="702" y="65" text-anchor="middle" direction="rtl" unicode-bidi="embed" fill="${cText}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="${rSize}" font-weight="700">${escapeXml(rightText)}</text>` : ''}
+  ${leftText ? `<text x="218" y="65" text-anchor="middle" direction="rtl" unicode-bidi="embed" fill="${cText}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="${lSize}" font-weight="700">${escapeXml(leftText)}</text>` : ''}
+  ${pageNum ? `<text x="460" y="66" text-anchor="middle" fill="${cText}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="24" font-weight="700">${escapeXml(pageNum)}</text>` : ''}
+</svg>`;
+      }
+
+      if (model.layout === 'dualline') {
+        const c1 = mc.customMain ? mc.mainFrame : model.palette.c1;
+        const c2 = mc.customLine2 ? mc.line2 : model.palette.c2;
+        const cFrame = mc.customNum ? mc.numFrame : null;
+        const dualMarkup = model.buildDualOrnament(c1, c2, cFrame);
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 116" width="920" height="116">
+  ${titleText ? `<text x="460" y="34" text-anchor="middle" direction="rtl" unicode-bidi="embed" fill="${model.palette.c1}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="${titleFontSize}" font-weight="700">${escapeXml(titleText)}</text>` : ''}
+  <g>
+    ${dualMarkup}
+  </g>
+  ${pageNum ? `<text x="460" y="79" text-anchor="middle" fill="${model.palette.c1}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="22" font-weight="700">${escapeXml(pageNum)}</text>` : ''}
+</svg>`;
+      }
+
+      if (model.layout === 'dualline_side') {
+        const c1 = mc.customMain ? mc.mainFrame : model.palette.c1;
+        const c2 = mc.customLine2 ? mc.line2 : model.palette.c2;
+        const cFrame = mc.customNum ? mc.numFrame : null;
+        const dualSideMarkup = model.buildDualSideOrnament(c1, c2, cFrame, pageType);
+        const groupTransform = isEven ? '' : ' transform="translate(920, 0) scale(-1, 1)"';
+        const titleX = isEven ? 415 : 505;
+        const numX = isEven ? 850 : 70;
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 116" width="920" height="116">
+  ${titleText ? `<text x="${titleX}" y="34" text-anchor="middle" direction="rtl" unicode-bidi="embed" fill="${model.palette.c1}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="${titleFontSize}" font-weight="700">${escapeXml(titleText)}</text>` : ''}
+  <g${groupTransform}>
+    ${dualSideMarkup}
+  </g>
+  ${pageNum ? `<text x="${numX}" y="79" text-anchor="middle" fill="${model.palette.c1}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="22" font-weight="700">${escapeXml(pageNum)}</text>` : ''}
+</svg>`;
+      }
+
+      const isConn = model.layout === 'connected';
+      const titleX = isConn ? (isEven ? 413 : 507) : (isEven ? 398 : 522);
+      const numX = isConn ? (isEven ? 851 : 69) : (isEven ? 852 : 68);
+      const ornamentMarkup = model.buildOrnament(cMain, cNumFrame);
+      const groupTransform = isEven ? '' : ' transform="translate(920, 0) scale(-1, 1)"';
+      const framedFontSize = len > 52 ? 20 : (len > 38 ? 23 : 27);
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 116" width="920" height="116">
+  <g${groupTransform}>
+    ${ornamentMarkup}
+  </g>
+  ${titleText ? `<text x="${titleX}" y="66" text-anchor="middle" direction="rtl" unicode-bidi="embed" fill="${cText}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="${framedFontSize}" font-weight="700">${escapeXml(titleText)}</text>` : ''}
+  ${pageNum ? `<text x="${numX}" y="66" text-anchor="middle" fill="${cText}" font-family="'Amiri', 'Traditional Arabic', 'Times New Roman', serif" font-size="25" font-weight="700">${escapeXml(pageNum)}</text>` : ''}
+</svg>`;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-2');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100', 'translate-y-0');
+        el.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function downloadSVG(modelId, pageType) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const svgStr = generateHeaderSVG(model, pageType, true);
+      const blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `tarweesa-model-${modelId}-${pageType}.svg`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast(`تم تحميل النموذج ${modelId} (${pageType === 'even' ? 'الزوجية' : 'الفردية'}) بصيغة SVG`);
+    }
+
+    function downloadPNG(modelId, pageType) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const svgStr = generateHeaderSVG(model, pageType, true);
+      const svgBlob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(svgBlob);
+      const img = new Image();
+      img.onload = function () {
+        const scale = 3;
+        const canvas = document.createElement('canvas');
+        canvas.width = 920 * scale;
+        canvas.height = 116 * scale;
+        const ctx = canvas.getContext('2d');
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, 920, 116);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(blob => {
+          if (!blob) return;
+          const pngUrl = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = pngUrl;
+          a.download = `tarweesa-model-${modelId}-${pageType}.png`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(pngUrl), 1000);
+          showToast(`تم تحميل النموذج ${modelId} (${pageType === 'even' ? 'الزوجية' : 'الفردية'}) بصيغة PNG شفافة`);
+        }, 'image/png');
+      };
+      img.onerror = function () {
+        URL.revokeObjectURL(url);
+        showToast('تعذّر تصدير PNG، يمكنك تحميل نسخة SVG مباشرة');
+      };
+      img.src = url;
+    }
+
+    // Pure-JS standard ZIP (STORE) builder for 4-file bundle downloads
+    const CRC32_TABLE = (() => {
+      const table = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) {
+          c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        }
+        table[i] = c >>> 0;
+      }
+      return table;
+    })();
+
+    function crc32Bytes(bytes) {
+      let crc = 0xFFFFFFFF;
+      for (let i = 0; i < bytes.length; i++) {
+        crc = CRC32_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+      }
+      return (crc ^ 0xFFFFFFFF) >>> 0;
+    }
+
+    function buildZipBlob(entries) {
+      const encoder = new TextEncoder();
+      const localParts = [];
+      const centralParts = [];
+      let offset = 0;
+
+      for (const entry of entries) {
+        const nameBytes = encoder.encode(entry.name);
+        const data = entry.data;
+        const crc = crc32Bytes(data);
+        const size = data.length;
+
+        const localHeader = new Uint8Array(30 + nameBytes.length);
+        const lv = new DataView(localHeader.buffer);
+        lv.setUint32(0, 0x04034b50, true);
+        lv.setUint16(4, 20, true);
+        lv.setUint16(6, 0x0800, true);
+        lv.setUint16(8, 0, true);
+        lv.setUint16(10, 0, true);
+        lv.setUint16(12, 0, true);
+        lv.setUint32(14, crc, true);
+        lv.setUint32(18, size, true);
+        lv.setUint32(22, size, true);
+        lv.setUint16(26, nameBytes.length, true);
+        lv.setUint16(28, 0, true);
+        localHeader.set(nameBytes, 30);
+
+        localParts.push(localHeader, data);
+
+        const centralHeader = new Uint8Array(46 + nameBytes.length);
+        const cv = new DataView(centralHeader.buffer);
+        cv.setUint32(0, 0x02014b50, true);
+        cv.setUint16(4, 20, true);
+        cv.setUint16(6, 20, true);
+        cv.setUint16(8, 0x0800, true);
+        cv.setUint16(10, 0, true);
+        cv.setUint16(12, 0, true);
+        cv.setUint16(14, 0, true);
+        cv.setUint32(16, crc, true);
+        cv.setUint32(20, size, true);
+        cv.setUint32(24, size, true);
+        cv.setUint16(28, nameBytes.length, true);
+        cv.setUint16(30, 0, true);
+        cv.setUint16(32, 0, true);
+        cv.setUint16(34, 0, true);
+        cv.setUint16(36, 0, true);
+        cv.setUint32(38, 0, true);
+        cv.setUint32(42, offset, true);
+        centralHeader.set(nameBytes, 46);
+
+        centralParts.push(centralHeader);
+        offset += localHeader.length + size;
+      }
+
+      const centralSize = centralParts.reduce((acc, part) => acc + part.length, 0);
+      const eocd = new Uint8Array(22);
+      const ev = new DataView(eocd.buffer);
+      ev.setUint32(0, 0x06054b50, true);
+      ev.setUint16(4, 0, true);
+      ev.setUint16(6, 0, true);
+      ev.setUint16(8, entries.length, true);
+      ev.setUint16(10, entries.length, true);
+      ev.setUint32(12, centralSize, true);
+      ev.setUint32(16, offset, true);
+      ev.setUint16(20, 0, true);
+
+      return new Blob([...localParts, ...centralParts, eocd], { type: 'application/zip' });
+    }
+
+    function svgToPngBytes(svgStr) {
+      return new Promise((resolve, reject) => {
+        const svgBlob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(svgBlob);
+        const img = new Image();
+        img.onload = function () {
+          const scale = 3;
+          const canvas = document.createElement('canvas');
+          canvas.width = 920 * scale;
+          canvas.height = 116 * scale;
+          const ctx = canvas.getContext('2d');
+          ctx.scale(scale, scale);
+          ctx.drawImage(img, 0, 0, 920, 116);
+          URL.revokeObjectURL(url);
+          canvas.toBlob(blob => {
+            if (!blob) return reject(new Error('PNG blob failed'));
+            blob.arrayBuffer().then(buf => resolve(new Uint8Array(buf))).catch(reject);
+          }, 'image/png');
+        };
+        img.onerror = function () {
+          URL.revokeObjectURL(url);
+          reject(new Error('SVG image load failed'));
+        };
+        img.src = url;
+      });
+    }
+
+    async function downloadAllZip(modelId, btnEl) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const origHtml = btnEl ? btnEl.innerHTML : '';
+      if (btnEl) {
+        btnEl.disabled = true;
+        btnEl.textContent = 'جاري الضغط...';
+      }
+      try {
+        const encoder = new TextEncoder();
+        const evenSvgStr = generateHeaderSVG(model, 'even', true);
+        const oddSvgStr = generateHeaderSVG(model, 'odd', true);
+        const [evenPngBytes, oddPngBytes] = await Promise.all([
+          svgToPngBytes(evenSvgStr),
+          svgToPngBytes(oddSvgStr)
+        ]);
+
+        const zipBlob = buildZipBlob([
+          { name: `tarweesa-model-${modelId}-even.svg`, data: encoder.encode(evenSvgStr) },
+          { name: `tarweesa-model-${modelId}-odd.svg`, data: encoder.encode(oddSvgStr) },
+          { name: `tarweesa-model-${modelId}-even.png`, data: evenPngBytes },
+          { name: `tarweesa-model-${modelId}-odd.png`, data: oddPngBytes }
+        ]);
+
+        const zipUrl = URL.createObjectURL(zipBlob);
+        const a = document.createElement('a');
+        a.href = zipUrl;
+        a.download = `tarweesa-model-${modelId}-all-4-files.zip`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(zipUrl), 1500);
+        showToast(`تم تحميل النموذج ${formatDigits(modelId)} (4 ملفات داخل ملف مضغوط ZIP)`);
+      } catch (err) {
+        showToast('تعذّر إنشاء الملف المضغوط، يرجى المحاولة مرة أخرى');
+      } finally {
+        if (btnEl) {
+          btnEl.disabled = false;
+          btnEl.innerHTML = origHtml;
+        }
+      }
+    }
+
+    function copySVG(modelId, pageType) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const svgStr = generateHeaderSVG(model, pageType, true);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(svgStr).then(() => {
+          showToast(`تم نسخ كود SVG للنموذج ${modelId} (${pageType === 'even' ? 'الزوجية' : 'الفردية'})`);
+        }).catch(() => fallbackCopy(svgStr));
+      } else {
+        fallbackCopy(svgStr);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ كود SVG بنجاح');
+      } catch (e) {
+        showToast('لم يتم النسخ تلقائياً، استخدم زر التحميل SVG');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function buildModelColorPanel(model) {
+      const mc = getModelColorState(model);
+      const isDual = model.layout === 'dualline' || model.layout === 'dualline_side';
+      const activeHex = getActivePickerHex(model);
+
+      const targets = isDual ? [
+        { key: 'all', label: 'الكل معاً', dot: null },
+        { key: 'mainFrame', label: 'الخط الأول', dot: mc.mainFrame },
+        { key: 'line2', label: 'الخط الثاني', dot: mc.line2 },
+        { key: 'numFrame', label: 'إطار الصفحة', dot: mc.numFrame }
+      ] : [
+        { key: 'all', label: 'الكل معاً', dot: null },
+        { key: 'mainFrame', label: 'الإطار الرئيسي', dot: mc.mainFrame },
+        { key: 'numFrame', label: 'إطار الصفحة', dot: mc.numFrame }
+      ];
+
+      const targetBtns = targets.map(t => {
+        const isActive = mc.activeTarget === t.key;
+        const cls = isActive
+          ? 'bg-[#1d1a16] text-white border-[#1d1a16] font-bold'
+          : 'bg-white text-[#1d1a16] border-[#d8cebd] font-medium hover:bg-[#f3ece0]';
+        const dotHtml = t.dot
+          ? `<span data-dot-part="${t.key}" class="w-2.5 h-2.5 rounded-full border border-black/20 shrink-0" style="background:${t.dot};"></span>`
+          : '';
+        return `<button type="button" data-action="selectTarget" data-id="${model.id}" data-target="${t.key}" class="px-2.5 py-1 text-[11px] rounded-lg border transition flex items-center gap-1.5 ${cls}">${dotHtml}<span>${t.label}</span></button>`;
+      }).join('');
+
+      const swatchBtns = QUICK_SWATCHES.map(s => `
+        <button type="button" data-action="applySwatch" data-id="${model.id}" data-color="${s.hex}" class="color-swatch ${activeHex.toLowerCase() === s.hex ? 'active' : ''}" style="background:${s.hex};" title="${s.title}"></button>
+      `).join('');
+
+      return `
+        <div class="px-4 sm:px-6 py-3 bg-[#f7f3eb] border-b border-[#e6dfd1] flex flex-wrap items-center justify-between gap-3 no-print" data-color-panel="${model.id}">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold text-[#645c50]">اختر الجزء:</span>
+            <div class="flex flex-wrap items-center gap-1.5" data-target-group="${model.id}">
+              ${targetBtns}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-[#d8cebd] bg-white cursor-pointer hover:border-[#8c6626] transition text-xs font-bold text-[#1d1a16]" title="افتح لوحة الألوان لاختيار أي لون">
+              <input type="color" data-color-picker="${model.id}" value="${activeHex}" class="w-5 h-5 p-0 border-0 bg-transparent cursor-pointer rounded" />
+              <span>لوحة الألوان</span>
+              <span data-hex-label="${model.id}" class="text-[10px] font-mono text-[#645c50]" dir="ltr">${activeHex.toUpperCase()}</span>
+            </label>
+
+            <div class="flex items-center gap-1" data-swatch-group="${model.id}">
+              ${swatchBtns}
+            </div>
+
+            <button type="button" data-action="resetModelColors" data-id="${model.id}" class="px-2.5 py-1 text-[11px] font-medium rounded-lg border border-[#d8cebd] bg-white hover:bg-[#efe8db] text-[#645c50] transition" title="إعادة ألوان هذا النموذج للوضع الافتراضي">إعادة</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateModelCardVisuals(modelId) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const card = document.querySelector(`article[data-model-card="${modelId}"]`);
+      if (!card) return;
+      const mc = getModelColorState(model);
+      const activeHex = getActivePickerHex(model);
+
+      const evenWrap = card.querySelector('.svg-even-slot');
+      const oddWrap = card.querySelector('.svg-odd-slot');
+      if (evenWrap) evenWrap.innerHTML = generateHeaderSVG(model, 'even');
+      if (oddWrap) oddWrap.innerHTML = generateHeaderSVG(model, 'odd');
+
+      const dotMain = card.querySelector('[data-dot-part="mainFrame"]');
+      const dotLine2 = card.querySelector('[data-dot-part="line2"]');
+      const dotNum = card.querySelector('[data-dot-part="numFrame"]');
+      if (dotMain) dotMain.style.background = mc.mainFrame;
+      if (dotLine2) dotLine2.style.background = mc.line2;
+      if (dotNum) dotNum.style.background = mc.numFrame;
+
+      const picker = card.querySelector(`input[data-color-picker="${modelId}"]`);
+      const hexLabel = card.querySelector(`[data-hex-label="${modelId}"]`);
+      if (picker && picker.value.toLowerCase() !== activeHex.toLowerCase()) picker.value = activeHex;
+      if (hexLabel) hexLabel.textContent = activeHex.toUpperCase();
+
+      card.querySelectorAll(`[data-swatch-group="${modelId}"] .color-swatch`).forEach(sw => {
+        sw.classList.toggle('active', sw.dataset.color.toLowerCase() === activeHex.toLowerCase());
+      });
+
+      const badge = card.querySelector(`[data-custom-badge="${modelId}"]`);
+      if (badge) {
+        badge.classList.toggle('hidden', !isModelCustomized(modelId));
+      }
+    }
+
+    function applyColorToModel(modelId, hex) {
+      const model = MODELS.find(m => m.id === modelId);
+      if (!model) return;
+      const mc = getModelColorState(model);
+      if (mc.activeTarget === 'all') {
+        mc.mainFrame = hex;
+        mc.line2 = hex;
+        mc.numFrame = hex;
+        mc.customMain = true;
+        mc.customLine2 = true;
+        mc.customNum = true;
+      } else if (mc.activeTarget === 'mainFrame') {
+        mc.mainFrame = hex;
+        mc.customMain = true;
+      } else if (mc.activeTarget === 'line2') {
+        mc.line2 = hex;
+        mc.customLine2 = true;
+      } else if (mc.activeTarget === 'numFrame') {
+        mc.numFrame = hex;
+        mc.customNum = true;
+      }
+      updateModelCardVisuals(modelId);
+    }
+
+    function renderModels() {
+      const grid = document.getElementById('modelsGrid');
+      const filtered = state.filter === 'all' ? MODELS : MODELS.filter(m => m.category === state.filter);
+      const countLabel = document.getElementById('visibleCountLabel');
+      if (countLabel) {
+        countLabel.textContent = `يعرض ${formatDigits(filtered.length)} نموذجاً — التحميل دائماً مفرّغ بدون نص (SVG / PNG / ZIP)`;
+      }
+
+      grid.innerHTML = filtered.map(model => {
+        const evenSvg = generateHeaderSVG(model, 'even');
+        const oddSvg = generateHeaderSVG(model, 'odd');
+        const isPanelOpen = state.openColorPanels.has(model.id);
+        const customized = isModelCustomized(model.id);
+
+        const mockupBody = state.showMockup ? `
+          <div class="mt-3 pt-3 border-t border-[#efe9de]/70 px-4 sm:px-6 pb-2">
+            <p class="font-book text-sm sm:text-base text-[#5a5347]/75 leading-relaxed text-justify">
+              اعلم أن العلم الشرعي أشرفُ ما تُصرف فيه الأعمار، وأجلُّ ما تُبذل فيه الأوقات، وهو ميراث النبوة الذي به تستقيم الأحكام، وتُعرف الحلال من الحرام، وتُبنى الفتوى على أصولها المحكمة وقواعدها المقررة...
+            </p>
+            <div class="h-9 sample-lines mt-2 rounded opacity-70"></div>
+          </div>
+        ` : '';
+
+        return `
+          <article data-model-card="${model.id}" class="model-card bg-white rounded-2xl border border-[#e4dccd] shadow-sm overflow-hidden">
+            <div class="px-4 sm:px-6 py-3.5 bg-[#fbf9f5] border-b border-[#ece5d8] flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <span class="inline-flex items-center justify-center min-w-[28px] h-7 px-1.5 rounded-lg bg-[#1d1a16] text-white text-xs font-bold">${formatDigits(model.id)}</span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h2 class="text-base font-bold text-[#1d1a16]">النموذج ${formatDigits(model.id)}: ${model.name}</h2>
+                    <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#f0e8da] text-[#7c5619] font-medium">${model.categoryLabel}</span>
+                  </div>
+                  <p class="text-xs text-[#645c50] mt-0.5">${model.desc}</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-1.5 no-print">
+                <button type="button" data-action="toggleColorPanel" data-id="${model.id}" class="px-2.5 py-1.5 text-xs font-bold rounded-lg border transition flex items-center gap-1.5 ${isPanelOpen ? 'bg-[#1d1a16] text-white border-[#1d1a16]' : 'bg-[#faf4e8] hover:bg-[#f1e5cd] text-[#7c5619] border-[#d9c39b]'}" title="إظهار أو إخفاء خيارات تلوين هذا النموذج">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                  <span>تلوين</span>
+                  <span data-custom-badge="${model.id}" class="w-2 h-2 rounded-full bg-[#c2410c] ${customized ? '' : 'hidden'}" title="تم تخصيص ألوان هذا النموذج"></span>
+                </button>
+                <button type="button" data-action="svg" data-id="${model.id}" data-type="even" class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#d9d0c1] bg-white hover:bg-[#f3ece0] text-[#1d1a16] transition">SVG زوجية</button>
+                <button type="button" data-action="svg" data-id="${model.id}" data-type="odd" class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#d9d0c1] bg-white hover:bg-[#f3ece0] text-[#1d1a16] transition">SVG فردية</button>
+                <button type="button" data-action="png" data-id="${model.id}" data-type="even" class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#d9d0c1] bg-white hover:bg-[#f3ece0] text-[#7c5619] transition">PNG زوجية</button>
+                <button type="button" data-action="png" data-id="${model.id}" data-type="odd" class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[#d9d0c1] bg-white hover:bg-[#f3ece0] text-[#7c5619] transition">PNG فردية</button>
+                <button type="button" data-action="zip" data-id="${model.id}" class="px-2.5 py-1.5 text-xs font-bold rounded-lg bg-[#8c6626] hover:bg-[#73521c] text-white transition flex items-center gap-1" title="تحميل 4 ملفات (SVG و PNG للزوجية والفردية) في ملف مضغوط ZIP">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>تحميل الكل (ZIP)</span>
+                </button>
+              </div>
+            </div>
+
+            ${isPanelOpen ? buildModelColorPanel(model) : ''}
+
+            <div class="p-4 sm:p-6 space-y-4">
+              <div class="book-paper-preview rounded-xl p-3 sm:p-4">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="inline-flex items-center gap-1.5 text-xs font-bold text-[#7c5619]">
+                    <span class="w-2 h-2 rounded-full bg-[#8c6626]"></span>
+                    ${model.layout === 'dualline_side' ? 'الصفحة الزوجية — خطّان ملوّنان وإطار الرقم أقصى اليمين' : (model.layout === 'dualline' ? 'الصفحة الزوجية — خطّان ملوّنان وإطار الرقم في الوسط' : (model.layout === 'centered_frame' ? 'الصفحة الزوجية — إطار رئيسي ورقم الصفحة في الوسط' : (model.layout === 'connected' ? 'الصفحة الزوجية — خانة الرقم متّصلة أقصى اليمين' : 'الصفحة الزوجية — إطار الرقم أقصى اليمين')))}
+                  </span>
+                  <button type="button" data-action="copy" data-id="${model.id}" data-type="even" class="text-[11px] text-[#645c50] hover:text-[#1d1a16] underline underline-offset-2 no-print">نسخ كود SVG</button>
+                </div>
+                <div class="header-svg-wrap svg-even-slot" dir="ltr">
+                  ${evenSvg}
+                </div>
+                ${mockupBody}
+              </div>
+
+              <div class="book-paper-preview rounded-xl p-3 sm:p-4">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="inline-flex items-center gap-1.5 text-xs font-bold text-[#1d1a16]">
+                    <span class="w-2 h-2 rounded-full bg-[#1d1a16]"></span>
+                    ${model.layout === 'dualline_side' ? 'الصفحة الفردية — خطّان ملوّنان وإطار الرقم أقصى اليسار' : (model.layout === 'dualline' ? 'الصفحة الفردية — خطّان ملوّنان وإطار الرقم في الوسط' : (model.layout === 'centered_frame' ? 'الصفحة الفردية — إطار رئيسي ورقم الصفحة في الوسط' : (model.layout === 'connected' ? 'الصفحة الفردية — خانة الرقم متّصلة أقصى اليسار' : 'الصفحة الفردية — إطار الرقم أقصى اليسار')))}
+                  </span>
+                  <button type="button" data-action="copy" data-id="${model.id}" data-type="odd" class="text-[11px] text-[#645c50] hover:text-[#1d1a16] underline underline-offset-2 no-print">نسخ كود SVG</button>
+                </div>
+                <div class="header-svg-wrap svg-odd-slot" dir="ltr">
+                  ${oddSvg}
+                </div>
+                ${mockupBody}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('modelsGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const id = Number(btn.dataset.id);
+      const type = btn.dataset.type;
+
+      if (action === 'svg') downloadSVG(id, type);
+      else if (action === 'png') downloadPNG(id, type);
+      else if (action === 'zip') downloadAllZip(id, btn);
+      else if (action === 'copy') copySVG(id, type);
+      else if (action === 'toggleColorPanel') {
+        if (state.openColorPanels.has(id)) state.openColorPanels.delete(id);
+        else state.openColorPanels.add(id);
+        renderModels();
+      } else if (action === 'selectTarget') {
+        const model = MODELS.find(m => m.id === id);
+        if (!model) return;
+        const mc = getModelColorState(model);
+        mc.activeTarget = btn.dataset.target;
+        const card = document.querySelector(`article[data-model-card="${id}"]`);
+        if (card) {
+          card.querySelectorAll(`[data-target-group="${id}"] button[data-action="selectTarget"]`).forEach(b => {
+            const active = b.dataset.target === mc.activeTarget;
+            b.className = `px-2.5 py-1 text-[11px] rounded-lg border transition flex items-center gap-1.5 ${active ? 'bg-[#1d1a16] text-white border-[#1d1a16] font-bold' : 'bg-white text-[#1d1a16] border-[#d8cebd] font-medium hover:bg-[#f3ece0]'}`;
+          });
+        }
+        updateModelCardVisuals(id);
+      } else if (action === 'applySwatch') {
+        applyColorToModel(id, btn.dataset.color);
+      } else if (action === 'resetModelColors') {
+        delete state.modelColors[id];
+        const model = MODELS.find(m => m.id === id);
+        if (model) getModelColorState(model);
+        renderModels();
+        showToast(`تمت إعادة ألوان النموذج ${formatDigits(id)} للوضع الافتراضي`);
+      }
+    });
+
+    document.getElementById('modelsGrid').addEventListener('input', (e) => {
+      const picker = e.target.closest('input[data-color-picker]');
+      if (!picker) return;
+      const id = Number(picker.dataset.colorPicker);
+      applyColorToModel(id, picker.value);
+    });
+
+    document.getElementById('inputEvenTitle').addEventListener('input', (e) => {
+      state.evenTitle = e.target.value;
+      renderModels();
+    });
+    document.getElementById('inputOddTitle').addEventListener('input', (e) => {
+      state.oddTitle = e.target.value;
+      renderModels();
+    });
+    document.getElementById('inputEvenNum').addEventListener('input', (e) => {
+      state.evenNum = e.target.value;
+      renderModels();
+    });
+    document.getElementById('inputOddNum').addEventListener('input', (e) => {
+      state.oddNum = e.target.value;
+      renderModels();
+    });
+    document.getElementById('chkArabicDigits').addEventListener('change', (e) => {
+      state.arabicDigits = e.target.checked;
+      renderModels();
+    });
+    document.getElementById('chkBlankFrames').addEventListener('change', (e) => {
+      state.blankFrames = e.target.checked;
+      renderModels();
+    });
+    document.getElementById('selectWeight').addEventListener('change', (e) => {
+      state.weight = Number(e.target.value) || 1;
+      renderModels();
+    });
+
+    document.getElementById('filterBar').addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter-pill');
+      if (!btn) return;
+      document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      state.filter = btn.dataset.filter;
+      renderModels();
+    });
+
+    document.getElementById('btnToggleMockup').addEventListener('click', (e) => {
+      state.showMockup = !state.showMockup;
+      e.currentTarget.textContent = state.showMockup ? 'إخفاء نص الصفحة المحاكى' : 'معاينة داخل صفحة كتاب';
+      renderModels();
+    });
+
+    document.getElementById('btnPrint').addEventListener('click', () => {
+      window.print();
+    });
+
+    renderModels();
+  </script>
+</body>
+</html>
